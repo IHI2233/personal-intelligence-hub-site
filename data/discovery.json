@@ -1,0 +1,527 @@
+{
+ "generatedAt": "2026-12-15T10:31:55+00:00",
+ "channels": [
+  {
+   "name": "OpenAI Agents SDK",
+   "status": "ok",
+   "lastSuccess": "2026-12-15T10:31:55+00:00",
+   "added": 15,
+   "items": [
+    {
+     "title": "OpenAI Agents SDK · v1.0.0-alpha.7",
+     "sourceUrl": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.7",
+     "field": "OpenAI Agents SDK",
+     "date": "2026-12-14",
+     "summary": "预发布 · GitHub Releases · 请查看原始变更说明",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
+    },
+    {
+     "title": "OpenAI Agents SDK · v1.0.0-alpha.6",
+     "sourceUrl": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6",
+     "field": "OpenAI Agents SDK",
+     "date": "2026-12-09",
+     "summary": "预发布 · GitHub Releases · 请查看原始变更说明",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
+    },
+    {
+     "title": "OpenAI Agents SDK · v0.27.0",
+     "sourceUrl": "https://github.com/openai/openai-agents-python/releases/tag/v0.27.0",
+     "field": "OpenAI Agents SDK",
+     "date": "2026-12-09",
+     "summary": "发布记录 · GitHub Releases · 请查看原始变更说明",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
+    },
+    {
+     "title": "OpenAI Agents SDK · v1.0.0-alpha.5",
+     "sourceUrl": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.5",
+     "field": "OpenAI Agents SDK",
+     "date": "2026-12-07",
+     "summary": "预发布 · GitHub Releases · 请查看原始变更说明",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
+    },
+    {
+     "title": "OpenAI Agents SDK · v1.0.0-alpha.4",
+     "sourceUrl": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.4",
+     "field": "OpenAI Agents SDK",
+     "date": "2026-12-04",
+     "summary": "预发布 · GitHub Releases · 请查看原始变更说明",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
+    },
+    {
+     "title": "OpenAI Agents SDK · v1.0.0-alpha.3",
+     "sourceUrl": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.3",
+     "field": "OpenAI Agents SDK",
+     "date": "2026-12-02",
+     "summary": "预发布 · GitHub Releases · 请查看原始变更说明",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
+    },
+    {
+     "title": "OpenAI Agents SDK · v0.26.2",
+     "sourceUrl": "https://github.com/openai/openai-agents-python/releases/tag/v0.26.2",
+     "field": "OpenAI Agents SDK",
+     "date": "2026-12-01",
+     "summary": "发布记录 · GitHub Releases · 请查看原始变更说明",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
+    },
+    {
+     "title": "OpenAI Agents SDK · v0.26.1",
+     "sourceUrl": "https://github.com/openai/openai-agents-python/releases/tag/v0.26.1",
+     "field": "OpenAI Agents SDK",
+     "date": "2026-11-30",
+     "summary": "发布记录 · GitHub Releases · 请查看原始变更说明",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
+    },
+    {
+     "title": "OpenAI Agents SDK · v0.26.0",
+     "sourceUrl": "https://github.com/openai/openai-agents-python/releases/tag/v0.26.0",
+     "field": "OpenAI Agents SDK",
+     "date": "2026-11-24",
+     "summary": "发布记录 · GitHub Releases · 请查看原始变更说明",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
+    },
+    {
+     "title": "OpenAI Agents SDK · v1.0.0-alpha.2",
+     "sourceUrl": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.2",
+     "field": "OpenAI Agents SDK",
+     "date": "2026-11-23",
+     "summary": "预发布 · GitHub Releases · 请查看原始变更说明",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
+    },
+    {
+     "title": "OpenAI Agents SDK · v1.0.0-alpha.1",
+     "sourceUrl": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.1",
+     "field": "OpenAI Agents SDK",
+     "date": "2026-11-20",
+     "summary": "预发布 · GitHub Releases · 请查看原始变更说明",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
+    },
+    {
+     "title": "OpenAI Agents SDK · v0.25.0",
+     "sourceUrl": "https://github.com/openai/openai-agents-python/releases/tag/v0.25.0",
+     "field": "OpenAI Agents SDK",
+     "date": "2026-11-18",
+     "summary": "发布记录 · GitHub Releases · 请查看原始变更说明",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
+    },
+    {
+     "title": "OpenAI Agents SDK · v0.24.0-alpha.8",
+     "sourceUrl": "https://github.com/openai/openai-agents-python/releases/tag/v0.24.0-alpha.8",
+     "field": "OpenAI Agents SDK",
+     "date": "2026-11-16",
+     "summary": "预发布 · GitHub Releases · 请查看原始变更说明",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
+    },
+    {
+     "title": "OpenAI Agents SDK · v0.24.0-alpha.7",
+     "sourceUrl": "https://github.com/openai/openai-agents-python/releases/tag/v0.24.0-alpha.7",
+     "field": "OpenAI Agents SDK",
+     "date": "2026-11-08",
+     "summary": "预发布 · GitHub Releases · 请查看原始变更说明",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
+    },
+    {
+     "title": "OpenAI Agents SDK · v0.24.0-alpha.6",
+     "sourceUrl": "https://github.com/openai/openai-agents-python/releases/tag/v0.24.0-alpha.6",
+     "field": "OpenAI Agents SDK",
+     "date": "2026-11-03",
+     "summary": "预发布 · GitHub Releases · 请查看原始变更说明",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
+    }
+   ]
+  },
+  {
+   "name": "OpenAI Python SDK",
+   "status": "ok",
+   "lastSuccess": "2026-12-15T10:31:55+00:00",
+   "added": 15,
+   "items": [
+    {
+     "title": "OpenAI Python SDK · v3.69.1",
+     "sourceUrl": "https://github.com/openai/openai-python/releases/tag/v3.69.1",
+     "field": "OpenAI Python SDK",
+     "date": "2026-12-14",
+     "summary": "发布记录 · GitHub Releases · 请查看原始变更说明",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
+    },
+    {
+     "title": "OpenAI Python SDK · v3.69.0",
+     "sourceUrl": "https://github.com/openai/openai-python/releases/tag/v3.69.0",
+     "field": "OpenAI Python SDK",
+     "date": "2026-12-14",
+     "summary": "发布记录 · GitHub Releases · 请查看原始变更说明",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
+    },
+    {
+     "title": "OpenAI Python SDK · v3.68.0",
+     "sourceUrl": "https://github.com/openai/openai-python/releases/tag/v3.68.0",
+     "field": "OpenAI Python SDK",
+     "date": "2026-12-12",
+     "summary": "发布记录 · GitHub Releases · 请查看原始变更说明",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
+    },
+    {
+     "title": "OpenAI Python SDK · v3.67.0",
+     "sourceUrl": "https://github.com/openai/openai-python/releases/tag/v3.67.0",
+     "field": "OpenAI Python SDK",
+     "date": "2026-12-11",
+     "summary": "发布记录 · GitHub Releases · 请查看原始变更说明",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
+    },
+    {
+     "title": "OpenAI Python SDK · v3.66.0",
+     "sourceUrl": "https://github.com/openai/openai-python/releases/tag/v3.66.0",
+     "field": "OpenAI Python SDK",
+     "date": "2026-12-07",
+     "summary": "发布记录 · GitHub Releases · 请查看原始变更说明",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
+    },
+    {
+     "title": "OpenAI Python SDK · v3.65.0",
+     "sourceUrl": "https://github.com/openai/openai-python/releases/tag/v3.65.0",
+     "field": "OpenAI Python SDK",
+     "date": "2026-12-05",
+     "summary": "发布记录 · GitHub Releases · 请查看原始变更说明",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
+    },
+    {
+     "title": "OpenAI Python SDK · v3.64.0",
+     "sourceUrl": "https://github.com/openai/openai-python/releases/tag/v3.64.0",
+     "field": "OpenAI Python SDK",
+     "date": "2026-12-05",
+     "summary": "发布记录 · GitHub Releases · 请查看原始变更说明",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
+    },
+    {
+     "title": "OpenAI Python SDK · v3.63.0",
+     "sourceUrl": "https://github.com/openai/openai-python/releases/tag/v3.63.0",
+     "field": "OpenAI Python SDK",
+     "date": "2026-12-03",
+     "summary": "发布记录 · GitHub Releases · 请查看原始变更说明",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
+    },
+    {
+     "title": "OpenAI Python SDK · v3.62.2",
+     "sourceUrl": "https://github.com/openai/openai-python/releases/tag/v3.62.2",
+     "field": "OpenAI Python SDK",
+     "date": "2026-12-02",
+     "summary": "发布记录 · GitHub Releases · 请查看原始变更说明",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
+    },
+    {
+     "title": "OpenAI Python SDK · v3.62.1",
+     "sourceUrl": "https://github.com/openai/openai-python/releases/tag/v3.62.1",
+     "field": "OpenAI Python SDK",
+     "date": "2026-12-02",
+     "summary": "发布记录 · GitHub Releases · 请查看原始变更说明",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
+    },
+    {
+     "title": "OpenAI Python SDK · v3.62.0",
+     "sourceUrl": "https://github.com/openai/openai-python/releases/tag/v3.62.0",
+     "field": "OpenAI Python SDK",
+     "date": "2026-12-01",
+     "summary": "发布记录 · GitHub Releases · 请查看原始变更说明",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
+    },
+    {
+     "title": "OpenAI Python SDK · v3.61.0",
+     "sourceUrl": "https://github.com/openai/openai-python/releases/tag/v3.61.0",
+     "field": "OpenAI Python SDK",
+     "date": "2026-11-30",
+     "summary": "发布记录 · GitHub Releases · 请查看原始变更说明",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
+    },
+    {
+     "title": "OpenAI Python SDK · v3.60.0",
+     "sourceUrl": "https://github.com/openai/openai-python/releases/tag/v3.60.0",
+     "field": "OpenAI Python SDK",
+     "date": "2026-11-26",
+     "summary": "发布记录 · GitHub Releases · 请查看原始变更说明",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
+    },
+    {
+     "title": "OpenAI Python SDK · v3.59.0",
+     "sourceUrl": "https://github.com/openai/openai-python/releases/tag/v3.59.0",
+     "field": "OpenAI Python SDK",
+     "date": "2026-11-24",
+     "summary": "发布记录 · GitHub Releases · 请查看原始变更说明",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
+    },
+    {
+     "title": "OpenAI Python SDK · v3.58.0",
+     "sourceUrl": "https://github.com/openai/openai-python/releases/tag/v3.58.0",
+     "field": "OpenAI Python SDK",
+     "date": "2026-11-23",
+     "summary": "发布记录 · GitHub Releases · 请查看原始变更说明",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
+    }
+   ]
+  },
+  {
+   "name": "SiC MOSFET",
+   "status": "ok",
+   "lastSuccess": "2026-12-15T10:31:55+00:00",
+   "added": 9,
+   "items": [
+    {
+     "title": "4H-SiC Planar Split-Gate MOSFET with Recessed Gate and Shield Region",
+     "sourceUrl": "https://doi.org/10.3390/electronics15245851",
+     "field": "SiC MOSFET",
+     "date": "2026-12-13",
+     "summary": "Crossref 题录 · MDPI AG · 按标题筛选，未核验全文",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
+    },
+    {
+     "title": "A Surrogate-Assisted TCAD Modeling Framework for 4H-SiC/SiO\n                    <sub>2</sub>\n                    Interface in 4H-SiC MOSFET",
+     "sourceUrl": "https://doi.org/10.1109/led.2026.3735340",
+     "field": "SiC MOSFET",
+     "date": "2026-11",
+     "summary": "Crossref 题录 · Institute of Electrical and Electronics Engineers (IEEE) · 按标题筛选，未核验全文",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
+    },
+    {
+     "title": "Automatic TCAD calibration based on Bayesian optimization for SiC MOSFET",
+     "sourceUrl": "https://doi.org/10.1007/s11432-025-4974-4",
+     "field": "SiC MOSFET",
+     "date": "2026-10-27",
+     "summary": "Crossref 题录 · Springer Science and Business Media LLC · 按标题筛选，未核验全文",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
+    },
+    {
+     "title": "Research of a double-trench SiC MOSFET with an integrated low-loss diode",
+     "sourceUrl": "https://doi.org/10.1016/j.mejo.2026.107412",
+     "field": "SiC MOSFET",
+     "date": "2026-10",
+     "summary": "Crossref 题录 · Elsevier BV · 按标题筛选，未核验全文",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
+    },
+    {
+     "title": "4H–SiC superjunction MOSFET with N-PolySi/N–SiC heterojunction for low reverse conduction voltage",
+     "sourceUrl": "https://doi.org/10.1016/j.micrna.2026.208758",
+     "field": "SiC MOSFET",
+     "date": "2026-09",
+     "summary": "Crossref 题录 · Elsevier BV · 按标题筛选，未核验全文",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
+    },
+    {
+     "title": "SiC MOSFET reliability: Review of degradation mechanisms, failures, and enhancement strategies",
+     "sourceUrl": "https://doi.org/10.1016/j.eprime.2026.201163",
+     "field": "SiC MOSFET",
+     "date": "2026-09",
+     "summary": "Crossref 题录 · Elsevier BV · 按标题筛选，未核验全文",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
+    },
+    {
+     "title": "Degradation Mechanism of 4H-SiC MOSFET Under 10-MeV Proton Irradiation",
+     "sourceUrl": "https://doi.org/10.1109/tdmr.2026.3716277",
+     "field": "SiC MOSFET",
+     "date": "2026-09",
+     "summary": "Crossref 题录 · Institute of Electrical and Electronics Engineers (IEEE) · 按标题筛选，未核验全文",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
+    },
+    {
+     "title": "Novel symmetric split-gate trench SiC MOSFET with improved reliability and performance",
+     "sourceUrl": "https://doi.org/10.1016/j.mejo.2026.107288",
+     "field": "SiC MOSFET",
+     "date": "2026-09",
+     "summary": "Crossref 题录 · Elsevier BV · 按标题筛选，未核验全文",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
+    },
+    {
+     "title": "Comprehensive Investigation on Degradation of SiC SBD-Embedded MOSFET Under Repetitive UIS Stress",
+     "sourceUrl": "https://doi.org/10.1109/ted.2026.3715459",
+     "field": "SiC MOSFET",
+     "date": "2026-09",
+     "summary": "Crossref 题录 · Institute of Electrical and Electronics Engineers (IEEE) · 按标题筛选，未核验全文",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
+    }
+   ]
+  },
+  {
+   "name": "人机信任",
+   "status": "ok",
+   "lastSuccess": "2026-12-15T10:31:55+00:00",
+   "added": 10,
+   "items": [
+    {
+     "title": "Human-centric AI digital human advisors and brand trust: social presence versus telepresence",
+     "sourceUrl": "https://doi.org/10.1057/s41599-026-09821-1",
+     "field": "人机信任",
+     "date": "2026-12-02",
+     "summary": "Crossref 题录 · Springer Science and Business Media LLC · 按标题筛选，未核验全文",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
+    },
+    {
+     "title": "Longitudinal associations among curiosity, Human–AI trust, and functional dependence in generative AI use",
+     "sourceUrl": "https://doi.org/10.3389/fpsyg.2026.2012567",
+     "field": "人机信任",
+     "date": "2026-11-24",
+     "summary": "Crossref 题录 · Frontiers Media SA · 按标题筛选，未核验全文",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
+    },
+    {
+     "title": "Changes in Perceptions of Trust in Human-AI Interactions",
+     "sourceUrl": "https://doi.org/10.1177/10711813261498742",
+     "field": "人机信任",
+     "date": "2026-10-27",
+     "summary": "Crossref 题录 · SAGE Publications · 按标题筛选，未核验全文",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
+    },
+    {
+     "title": "Human-AI Collaboration in Language Assessment:  EFL Learners' Trust, Anxiety, and AI Literacy in  AI-Mediated Writing Feedback",
+     "sourceUrl": "https://doi.org/10.55074/hesj.vi57.1998",
+     "field": "人机信任",
+     "date": "2026-10-27",
+     "summary": "Crossref 题录 · Taiz University · 按标题筛选，未核验全文",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
+    },
+    {
+     "title": "Effect of Trust in AI on Human AI Relationship among University Students",
+     "sourceUrl": "https://doi.org/10.67785/pjpp.1.397",
+     "field": "人机信任",
+     "date": "2026-10-23",
+     "summary": "Crossref 题录 · Center of Mental Health Research, Pakistan · 按标题筛选，未核验全文",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
+    },
+    {
+     "title": "Multimodal Trust Assessment in Human–AI Shared Control Systems",
+     "sourceUrl": "https://doi.org/10.3390/app162010027",
+     "field": "人机信任",
+     "date": "2026-10-10",
+     "summary": "Crossref 题录 · MDPI AG · 按标题筛选，未核验全文",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
+    },
+    {
+     "title": "Adaptive Trust-Aware SOC Human–AI Teaming for resilient operations",
+     "sourceUrl": "https://doi.org/10.1016/j.cose.2026.104971",
+     "field": "人机信任",
+     "date": "2026-10",
+     "summary": "Crossref 题录 · Elsevier BV · 按标题筛选，未核验全文",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
+    },
+    {
+     "title": "The Trust Paradox in AI–Blockchain Systems: Exploring Transparency, Immutability, and Human Trust",
+     "sourceUrl": "https://doi.org/10.22214/ijraset.2026.84793",
+     "field": "人机信任",
+     "date": "2026-09-30",
+     "summary": "Crossref 题录 · International Journal for Research in Applied Science and Engineering Technology · 按标题筛选，未核验全文",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
+    },
+    {
+     "title": "Voices of Authority?! Trust in Human and AI-Generated Educational Podcasts",
+     "sourceUrl": "https://doi.org/10.30958/ajmmc.12-4-1",
+     "field": "人机信任",
+     "date": "2026-09-29",
+     "summary": "Crossref 题录 · Athens Institute for Education and Research ATINER · 按标题筛选，未核验全文",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
+    },
+    {
+     "title": "Predicting Trust Contagion via Gaze Allocation in Multi-Human-AI Teams",
+     "sourceUrl": "https://doi.org/10.1177/10711813261485934",
+     "field": "人机信任",
+     "date": "2026-09-06",
+     "summary": "Crossref 题录 · SAGE Publications · 按标题筛选，未核验全文",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
+    }
+   ]
+  }
+ ]
+}
