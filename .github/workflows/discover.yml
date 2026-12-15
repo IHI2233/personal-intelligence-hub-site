@@ -1,0 +1,31 @@
+name: Collect public topic feeds
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '37 10,22 * * *'
+  push:
+    branches: [main]
+    paths: ['scripts/discover.py', '.github/workflows/discover.yml']
+permissions:
+  contents: write
+concurrency:
+  group: public-topic-discovery
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch public metadata
+        run: python3 scripts/discover.py
+      - name: Save successful channels and report stale ones
+        if: always() && hashFiles('data/discovery.json') != ''
+        run: |
+          git config user.name github-actions[bot]
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/discovery.json
+          git diff --cached --quiet && exit 0
+          git commit -m 'Refresh public discovery channels'
+          git pull --rebase origin main
+          git push origin HEAD:main
