@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-16T00:02:37+00:00",
+ "generatedAt": "2026-12-16T00:03:55+00:00",
  "channels": [
   {
    "name": "OpenAI Agents SDK",
-   "status": "ok",
+   "status": "error",
    "lastSuccess": "2026-12-15T10:31:55+00:00",
-   "added": 15,
+   "added": 0,
    "items": [
     {
      "title": "OpenAI Agents SDK · v1.0.0-alpha.7",
@@ -161,9 +161,9 @@
   },
   {
    "name": "OpenAI Python SDK",
-   "status": "ok",
+   "status": "error",
    "lastSuccess": "2026-12-15T10:31:55+00:00",
-   "added": 15,
+   "added": 0,
    "items": [
     {
      "title": "OpenAI Python SDK · v3.69.1",
@@ -320,8 +320,8 @@
   {
    "name": "SiC MOSFET",
    "status": "ok",
-   "lastSuccess": "2026-12-15T10:31:55+00:00",
-   "added": 9,
+   "lastSuccess": "2026-12-16T00:03:55+00:00",
+   "added": 5,
    "items": [
     {
      "title": "4H-SiC Planar Split-Gate MOSFET with Recessed Gate and Shield Region",
@@ -334,6 +334,36 @@
      "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
     },
     {
+     "title": "Research of the development of characteristics of SiC MOSFET in the third quadrant",
+     "sourceUrl": "https://doi.org/10.54254/2977-3903/2026.39675",
+     "field": "SiC MOSFET",
+     "date": "2026-12-01",
+     "summary": "Crossref 题录 · EWA Publishing · 按标题筛选，未核验全文",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "首次采集 UTC 2026-12-16T00:03:55+00:00"
+    },
+    {
+     "title": "Investigation of Repetitive Surge Induced Degradation in Planar SiC MOSFET",
+     "sourceUrl": "https://doi.org/10.1109/tdmr.2026.3728887",
+     "field": "SiC MOSFET",
+     "date": "2026-12",
+     "summary": "Crossref 题录 · Institute of Electrical and Electronics Engineers (IEEE) · 按标题筛选，未核验全文",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "首次采集 UTC 2026-12-16T00:03:55+00:00"
+    },
+    {
+     "title": "Low-loss superjunction SiC MOSFET with improved breakdown voltage and reverse-recovery performance",
+     "sourceUrl": "https://doi.org/10.1088/1361-6641/aeba0c",
+     "field": "SiC MOSFET",
+     "date": "2026-11-01",
+     "summary": "Crossref 题录 · IOP Publishing · 按标题筛选，未核验全文",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "首次采集 UTC 2026-12-16T00:03:55+00:00"
+    },
+    {
      "title": "A Surrogate-Assisted TCAD Modeling Framework for 4H-SiC/SiO\n                    <sub>2</sub>\n                    Interface in 4H-SiC MOSFET",
      "sourceUrl": "https://doi.org/10.1109/led.2026.3735340",
      "field": "SiC MOSFET",
@@ -342,6 +372,16 @@
      "verification": "待核验",
      "knowledgeStatus": "发现",
      "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
+    },
+    {
+     "title": "Fast Unified Short-Circuit Protection for SiC MOSFET via Kelvin-Source Charge Integration",
+     "sourceUrl": "https://doi.org/10.1109/tpel.2026.3701711",
+     "field": "SiC MOSFET",
+     "date": "2026-11",
+     "summary": "Crossref 题录 · Institute of Electrical and Electronics Engineers (IEEE) · 按标题筛选，未核验全文",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "首次采集 UTC 2026-12-16T00:03:55+00:00"
     },
     {
      "title": "Automatic TCAD calibration based on Bayesian optimization for SiC MOSFET",
@@ -362,6 +402,16 @@
      "verification": "待核验",
      "knowledgeStatus": "发现",
      "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
+    },
+    {
+     "title": "PCB-Embedded SiC MOSFET Packaging Using Shield to Suppress Near-Field Magnetic Radiation",
+     "sourceUrl": "https://doi.org/10.1109/tmag.2026.3696692",
+     "field": "SiC MOSFET",
+     "date": "2026-10",
+     "summary": "Crossref 题录 · Institute of Electrical and Electronics Engineers (IEEE) · 按标题筛选，未核验全文",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "首次采集 UTC 2026-12-16T00:03:55+00:00"
     },
     {
      "title": "4H–SiC superjunction MOSFET with N-PolySi/N–SiC heterojunction for low reverse conduction voltage",
@@ -418,8 +468,8 @@
   {
    "name": "人机信任",
    "status": "ok",
-   "lastSuccess": "2026-12-15T10:31:55+00:00",
-   "added": 10,
+   "lastSuccess": "2026-12-16T00:03:55+00:00",
+   "added": 2,
    "items": [
     {
      "title": "Human-centric AI digital human advisors and brand trust: social presence versus telepresence",
@@ -430,6 +480,16 @@
      "verification": "待核验",
      "knowledgeStatus": "发现",
      "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
+    },
+    {
+     "title": "Trust me like a human: Unpacking the functional and non-functional dynamics of human-like trust in generative AI adoption",
+     "sourceUrl": "https://doi.org/10.1016/j.teler.2026.100371",
+     "field": "人机信任",
+     "date": "2026-12",
+     "summary": "Crossref 题录 · Elsevier BV · 按标题筛选，未核验全文",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "首次采集 UTC 2026-12-16T00:03:55+00:00"
     },
     {
      "title": "Longitudinal associations among curiosity, Human–AI trust, and functional dependence in generative AI use",
@@ -460,6 +520,16 @@
      "verification": "待核验",
      "knowledgeStatus": "发现",
      "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
+    },
+    {
+     "title": "Human-Centric AI Marketing, AI Trust, Customer Well-Being, and Digital Loyalty in Society 5.0",
+     "sourceUrl": "https://doi.org/10.29407/nusamba.v11i2.29312",
+     "field": "人机信任",
+     "date": "2026-10-27",
+     "summary": "Crossref 题录 · Universitas Nusantara PGRI Kediri · 按标题筛选，未核验全文",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "首次采集 UTC 2026-12-16T00:03:55+00:00"
     },
     {
      "title": "Effect of Trust in AI on Human AI Relationship among University Students",
@@ -529,8 +599,8 @@
    "name": "中国要闻",
    "kind": "news",
    "status": "ok",
-   "lastSuccess": "2026-12-16T00:02:37+00:00",
-   "added": 25,
+   "lastSuccess": "2026-12-16T00:03:55+00:00",
+   "added": 0,
    "items": [
     {
      "title": "欧盟在西非萨赫勒地区发起安全与防务倡议",
@@ -844,8 +914,8 @@
    "name": "国际与外交",
    "kind": "news",
    "status": "ok",
-   "lastSuccess": "2026-12-16T00:02:37+00:00",
-   "added": 55,
+   "lastSuccess": "2026-12-16T00:03:55+00:00",
+   "added": 0,
    "items": [
     {
      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
@@ -1523,8 +1593,8 @@
    "name": "经济与商业",
    "kind": "news",
    "status": "ok",
-   "lastSuccess": "2026-12-16T00:02:37+00:00",
-   "added": 36,
+   "lastSuccess": "2026-12-16T00:03:55+00:00",
+   "added": 0,
    "items": [
     {
      "title": "Credit union closes as members' savings returned",
@@ -1970,8 +2040,8 @@
    "name": "科技",
    "kind": "news",
    "status": "ok",
-   "lastSuccess": "2026-12-16T00:02:37+00:00",
-   "added": 15,
+   "lastSuccess": "2026-12-16T00:03:55+00:00",
+   "added": 0,
    "items": [
     {
      "title": "Watch: Trying out South Korea's free official AI chatbot",
@@ -2165,8 +2235,8 @@
    "name": "科学与环境",
    "kind": "news",
    "status": "ok",
-   "lastSuccess": "2026-12-16T00:02:37+00:00",
-   "added": 21,
+   "lastSuccess": "2026-12-16T00:03:55+00:00",
+   "added": 0,
    "items": [
     {
      "title": "Europe votes to develop independent astronaut programme",
@@ -2432,8 +2502,8 @@
    "name": "健康",
    "kind": "news",
    "status": "ok",
-   "lastSuccess": "2026-12-16T00:02:37+00:00",
-   "added": 28,
+   "lastSuccess": "2026-12-16T00:03:55+00:00",
+   "added": 0,
    "items": [
     {
      "title": "Woman fears contraceptive jab could have caused her brain tumours",
@@ -2783,8 +2853,8 @@
    "name": "文化",
    "kind": "news",
    "status": "ok",
-   "lastSuccess": "2026-12-16T00:02:37+00:00",
-   "added": 16,
+   "lastSuccess": "2026-12-16T00:03:55+00:00",
+   "added": 0,
    "items": [
     {
      "title": "Channel 4 boss denies Huw Edwards film was dropped over 'reputational concerns'",
@@ -2990,8 +3060,8 @@
    "name": "体育",
    "kind": "news",
    "status": "ok",
-   "lastSuccess": "2026-12-16T00:02:37+00:00",
-   "added": 51,
+   "lastSuccess": "2026-12-16T00:03:55+00:00",
+   "added": 0,
    "items": [
     {
      "title": "Cummins to miss second NZ Test through injury",
