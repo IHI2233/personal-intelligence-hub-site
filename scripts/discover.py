@@ -12,15 +12,32 @@ channels=[]
 news_channels=[]
 def fetch(url):
     req=urllib.request.Request(url,headers={'User-Agent':'IntelHub/0.3 (+https://github.com/ihi2233/personal-intelligence-hub-site)'})
-    with urllib.request.urlopen(req,timeout=60) as r:
+    with urllib.request.urlopen(req,timeout=12) as r:
         return json.loads(r.read(5000000))
 def collect(k,name):
     if k<2:
         repo=['openai-agents-python','openai-python'][k]
-        for x in fetch(f'https://api.github.com/repos/openai/{repo}/releases?per_page=15'):
+        root=f'https://github.com/openai/{repo}/releases/'
+        try:
+            releases=fetch(f'https://api.github.com/repos/openai/{repo}/releases?per_page=15')
+        except (OSError,ValueError):
+            request=urllib.request.Request(root.rstrip('/')+'.atom',headers={'User-Agent':'IntelHub RSS reader'})
+            with urllib.request.urlopen(request,timeout=12) as response:
+                payload=response.read(2_000_001)
+            if len(payload)>2_000_000 or b'<!DOCTYPE' in payload.upper():
+                raise ValueError('Oversized or unsupported Atom')
+            ns={'a':'http://www.w3.org/2005/Atom'}
+            for entry in ET.fromstring(payload).findall('a:entry',ns):
+                link=entry.find('a:link[@rel="alternate"]',ns)
+                url=link.get('href','') if link is not None else ''
+                when=entry.findtext('a:updated','',ns)
+                if url.startswith(root+'tag/') and when:
+                    yield url,name+' · '+url.split('/')[-1],when[:10],'GitHub 发布订阅 · 日期为记录更新时间，请查看原始变更说明'
+            return
+        for x in releases:
             if x.get('draft') or not x.get('published_at'):continue
             url=x['html_url']
-            if url.startswith(f'https://github.com/openai/{repo}/releases/'):
+            if url.startswith(root):
                 yield url,name+' · '+x['tag_name'],x['published_at'][:10],('预发布' if x.get('prerelease') else '发布记录')+' · GitHub Releases · 请查看原始变更说明'
     else:
         q=['SiC MOSFET','trust human AI'][k-2]
