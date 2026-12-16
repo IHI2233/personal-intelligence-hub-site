@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#123631"><meta name="description" content="跨领域公开新闻，自动采集，阅读原文">
+<title>全领域新闻 · IntelHub</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eff4f0;color:#152c26;font:16px/1.55 system-ui,sans-serif}main{width:min(720px,100%);margin:auto;padding:20px 15px 48px}header{background:#123631;color:#fff;border-radius:22px;padding:21px;margin-bottom:16px}h1{font-size:29px;margin:3px 0}header p{margin:5px 0;color:#cbe3d9}.top{display:flex;justify-content:space-between;align-items:center;gap:12px}.top a{color:#e1f4eb}.top button,nav button{font:inherit;min-height:44px;padding:8px 13px;border:1px solid #a9c5b9;border-radius:22px;background:white;color:#153a30;cursor:pointer}input{width:100%;min-height:46px;font:inherit;padding:10px 13px;border:1px solid #a9c5b9;border-radius:13px;margin-bottom:10px}nav{display:flex;gap:7px;flex-wrap:wrap}nav button[aria-pressed=true]{background:#123631;color:white;border-color:#123631}#state{min-height:24px;font-size:14px;color:#34564a}article{background:white;border:1px solid #dbe6df;border-radius:16px;padding:14px 16px;margin:10px 0}article h2{font-size:18px;line-height:1.36;margin:6px 0}a{color:#125849}article a{text-decoration:none}article a:hover{text-decoration:underline}small{font-size:13px;color:#365b50}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #0b8873;outline-offset:2px}#more{display:block;min-height:44px;margin:15px auto;padding:8px 18px;border:1px solid #a9c5b9;border-radius:22px;background:#fff;font:inherit}#more[hidden]{display:none}
+</style>
+</head>
+<body><main>
+<header><div class="top"><a href="./">IntelHub 首页</a><button id="refresh" type="button">刷新</button></div><h1>全领域新闻</h1><p>公开信源自动采集。外媒保留原标题，点标题可查看原文。</p></header>
+<input type="search" id="query" aria-label="搜索新闻" placeholder="搜索标题、领域或来源">
+<nav id="categories" aria-label="按领域筛选"></nav><p id="state" role="status">正在读取采集结果…</p>
+<section id="stories" aria-label="新闻列表"></section><button id="more" type="button" hidden>显示更多</button>
+</main>
+<script>
+'use strict';
+const el=id=>document.getElementById(id);
+const bank={rows:[],groups:[],current:'全部',limit:24,status:''};
+const safe=value=>{try{const u=new URL(value);return u.protocol==='https:'&&!u.username&&!u.password?u.href:null}catch{return null}};
+const fmt=stamp=>new Intl.DateTimeFormat('zh-CN',{dateStyle:'medium',timeStyle:'short',timeZone:'Asia/Shanghai'}).format(new Date(stamp));
+function setFilters(){
+  el('categories').replaceChildren(...['全部',...bank.groups.map(x=>x.name)].map(name=>{
+    const b=document.createElement('button');b.type='button';b.textContent=name;
+    b.setAttribute('aria-pressed',String(name===bank.current));
+    b.onclick=()=>{bank.current=name;bank.limit=24;for(const btn of el('categories').children)btn.setAttribute('aria-pressed',String(btn===b));render()};return b;
+  }));
+}
+function render(){
+  const q=el('query').value.trim().toLowerCase();
+  const matches=bank.rows.filter(x=>(bank.current==='全部'||x.field===bank.current)&&[x.title,x.summary,x.field,x.sourceName].join(' ').toLowerCase().includes(q));
+  const selected=bank.groups.find(x=>x.name===bank.current);
+  const note=selected&&selected.status!=='ok'?' · 部分或全部信源本轮未更新':'';
+  el('state').textContent=bank.status+note+(bank.groups.length?' · '+matches.length+' 条':'');
+  el('stories').replaceChildren(...matches.slice(0,bank.limit).map(x=>{
+    const card=document.createElement('article'), meta=document.createElement('small'), heading=document.createElement('h2'), link=document.createElement('a');
+    meta.textContent=[x.field,x.sourceName,x.publishedAt?fmt(x.publishedAt):x.date].filter(Boolean).join(' · ');
+    link.href=x.href;link.target='_blank';link.rel='noopener noreferrer';link.textContent=x.title;heading.append(link);card.append(meta,heading);return card;
+  }));
+  el('more').hidden=matches.length<=bank.limit;
+}
+async function sync(){
+  el('refresh').disabled=true;el('state').textContent='正在读取采集结果…';
+  try{
+    const response=await fetch('https://raw.githubusercontent.com/IHI2233/personal-intelligence-hub-site/main/data/discovery.json',{cache:'no-cache',signal:AbortSignal.timeout(14000)});
+    if(!response.ok)throw Error('网络错误');
+    const data=await response.json();
+    if(!Array.isArray(data.newsChannels))throw Error('等待首次新闻采集');
+    const rows=data.newsChannels.flatMap(g=>g.items).map(x=>({...x,href:safe(x.sourceUrl)})).filter(x=>x.href);
+    rows.sort((a,b)=>(b.publishedAt||b.date).localeCompare(a.publishedAt||a.date));
+    const seen=new Set();
+    bank.rows=rows.filter(x=>!seen.has(x.href)&&seen.add(x.href));bank.groups=data.newsChannels;
+    const stale=data.newsChannels.filter(x=>x.status!=='ok').length;
+    bank.status='采集 '+fmt(data.generatedAt)+'（北京时间）'+(stale?' · '+stale+' 个领域有信源异常':'');setFilters();
+  }catch(e){bank.status=(e.message==='等待首次新闻采集'?e.message:'暂时无法连接数据源')+(bank.rows.length?'，保留上一份结果':'，可稍后刷新');}
+  finally{el('refresh').disabled=false;render()}
+}
+el('refresh').onclick=sync;el('more').onclick=()=>{bank.limit+=24;render()};
+el('query').oninput=()=>{bank.limit=24;render()};sync();
+</script>
+</body></html>
