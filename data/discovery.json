@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-16T00:05:04+00:00",
+ "generatedAt": "2026-12-16T04:51:32+00:00",
  "channels": [
   {
    "name": "OpenAI Agents SDK",
    "status": "ok",
-   "lastSuccess": "2026-12-16T00:05:04+00:00",
+   "lastSuccess": "2026-12-16T04:51:32+00:00",
    "added": 0,
    "items": [
     {
@@ -12,7 +12,7 @@
      "sourceUrl": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.7",
      "field": "OpenAI Agents SDK",
      "date": "2026-12-14",
-     "summary": "GitHub 发布订阅 · 日期为记录更新时间，请查看原始变更说明",
+     "summary": "预发布 · GitHub Releases · 请查看原始变更说明",
      "verification": "待核验",
      "knowledgeStatus": "发现",
      "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
@@ -22,7 +22,7 @@
      "sourceUrl": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6",
      "field": "OpenAI Agents SDK",
      "date": "2026-12-09",
-     "summary": "GitHub 发布订阅 · 日期为记录更新时间，请查看原始变更说明",
+     "summary": "预发布 · GitHub Releases · 请查看原始变更说明",
      "verification": "待核验",
      "knowledgeStatus": "发现",
      "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
@@ -32,7 +32,7 @@
      "sourceUrl": "https://github.com/openai/openai-agents-python/releases/tag/v0.27.0",
      "field": "OpenAI Agents SDK",
      "date": "2026-12-09",
-     "summary": "GitHub 发布订阅 · 日期为记录更新时间，请查看原始变更说明",
+     "summary": "发布记录 · GitHub Releases · 请查看原始变更说明",
      "verification": "待核验",
      "knowledgeStatus": "发现",
      "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
@@ -42,7 +42,7 @@
      "sourceUrl": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.5",
      "field": "OpenAI Agents SDK",
      "date": "2026-12-07",
-     "summary": "GitHub 发布订阅 · 日期为记录更新时间，请查看原始变更说明",
+     "summary": "预发布 · GitHub Releases · 请查看原始变更说明",
      "verification": "待核验",
      "knowledgeStatus": "发现",
      "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
@@ -52,7 +52,7 @@
      "sourceUrl": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.4",
      "field": "OpenAI Agents SDK",
      "date": "2026-12-04",
-     "summary": "GitHub 发布订阅 · 日期为记录更新时间，请查看原始变更说明",
+     "summary": "预发布 · GitHub Releases · 请查看原始变更说明",
      "verification": "待核验",
      "knowledgeStatus": "发现",
      "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
@@ -62,7 +62,7 @@
      "sourceUrl": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.3",
      "field": "OpenAI Agents SDK",
      "date": "2026-12-02",
-     "summary": "GitHub 发布订阅 · 日期为记录更新时间，请查看原始变更说明",
+     "summary": "预发布 · GitHub Releases · 请查看原始变更说明",
      "verification": "待核验",
      "knowledgeStatus": "发现",
      "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
@@ -72,7 +72,7 @@
      "sourceUrl": "https://github.com/openai/openai-agents-python/releases/tag/v0.26.2",
      "field": "OpenAI Agents SDK",
      "date": "2026-12-01",
-     "summary": "GitHub 发布订阅 · 日期为记录更新时间，请查看原始变更说明",
+     "summary": "发布记录 · GitHub Releases · 请查看原始变更说明",
      "verification": "待核验",
      "knowledgeStatus": "发现",
      "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
@@ -82,7 +82,7 @@
      "sourceUrl": "https://github.com/openai/openai-agents-python/releases/tag/v0.26.1",
      "field": "OpenAI Agents SDK",
      "date": "2026-11-30",
-     "summary": "GitHub 发布订阅 · 日期为记录更新时间，请查看原始变更说明",
+     "summary": "发布记录 · GitHub Releases · 请查看原始变更说明",
      "verification": "待核验",
      "knowledgeStatus": "发现",
      "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
@@ -92,7 +92,7 @@
      "sourceUrl": "https://github.com/openai/openai-agents-python/releases/tag/v0.26.0",
      "field": "OpenAI Agents SDK",
      "date": "2026-11-24",
-     "summary": "GitHub 发布订阅 · 日期为记录更新时间，请查看原始变更说明",
+     "summary": "发布记录 · GitHub Releases · 请查看原始变更说明",
      "verification": "待核验",
      "knowledgeStatus": "发现",
      "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
@@ -102,7 +102,7 @@
      "sourceUrl": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.2",
      "field": "OpenAI Agents SDK",
      "date": "2026-11-23",
-     "summary": "GitHub 发布订阅 · 日期为记录更新时间，请查看原始变更说明",
+     "summary": "预发布 · GitHub Releases · 请查看原始变更说明",
      "verification": "待核验",
      "knowledgeStatus": "发现",
      "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
@@ -162,15 +162,25 @@
   {
    "name": "OpenAI Python SDK",
    "status": "ok",
-   "lastSuccess": "2026-12-16T00:05:04+00:00",
-   "added": 0,
+   "lastSuccess": "2026-12-16T04:51:32+00:00",
+   "added": 1,
    "items": [
+    {
+     "title": "OpenAI Python SDK · v3.70.0",
+     "sourceUrl": "https://github.com/openai/openai-python/releases/tag/v3.70.0",
+     "field": "OpenAI Python SDK",
+     "date": "2026-12-16",
+     "summary": "发布记录 · GitHub Releases · 请查看原始变更说明",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "首次采集 UTC 2026-12-16T04:51:32+00:00"
+    },
     {
      "title": "OpenAI Python SDK · v3.69.1",
      "sourceUrl": "https://github.com/openai/openai-python/releases/tag/v3.69.1",
      "field": "OpenAI Python SDK",
      "date": "2026-12-14",
-     "summary": "GitHub 发布订阅 · 日期为记录更新时间，请查看原始变更说明",
+     "summary": "发布记录 · GitHub Releases · 请查看原始变更说明",
      "verification": "待核验",
      "knowledgeStatus": "发现",
      "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
@@ -180,7 +190,7 @@
      "sourceUrl": "https://github.com/openai/openai-python/releases/tag/v3.69.0",
      "field": "OpenAI Python SDK",
      "date": "2026-12-14",
-     "summary": "GitHub 发布订阅 · 日期为记录更新时间，请查看原始变更说明",
+     "summary": "发布记录 · GitHub Releases · 请查看原始变更说明",
      "verification": "待核验",
      "knowledgeStatus": "发现",
      "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
@@ -190,7 +200,7 @@
      "sourceUrl": "https://github.com/openai/openai-python/releases/tag/v3.68.0",
      "field": "OpenAI Python SDK",
      "date": "2026-12-12",
-     "summary": "GitHub 发布订阅 · 日期为记录更新时间，请查看原始变更说明",
+     "summary": "发布记录 · GitHub Releases · 请查看原始变更说明",
      "verification": "待核验",
      "knowledgeStatus": "发现",
      "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
@@ -200,7 +210,7 @@
      "sourceUrl": "https://github.com/openai/openai-python/releases/tag/v3.67.0",
      "field": "OpenAI Python SDK",
      "date": "2026-12-11",
-     "summary": "GitHub 发布订阅 · 日期为记录更新时间，请查看原始变更说明",
+     "summary": "发布记录 · GitHub Releases · 请查看原始变更说明",
      "verification": "待核验",
      "knowledgeStatus": "发现",
      "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
@@ -210,7 +220,7 @@
      "sourceUrl": "https://github.com/openai/openai-python/releases/tag/v3.66.0",
      "field": "OpenAI Python SDK",
      "date": "2026-12-07",
-     "summary": "GitHub 发布订阅 · 日期为记录更新时间，请查看原始变更说明",
+     "summary": "发布记录 · GitHub Releases · 请查看原始变更说明",
      "verification": "待核验",
      "knowledgeStatus": "发现",
      "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
@@ -220,7 +230,7 @@
      "sourceUrl": "https://github.com/openai/openai-python/releases/tag/v3.65.0",
      "field": "OpenAI Python SDK",
      "date": "2026-12-05",
-     "summary": "GitHub 发布订阅 · 日期为记录更新时间，请查看原始变更说明",
+     "summary": "发布记录 · GitHub Releases · 请查看原始变更说明",
      "verification": "待核验",
      "knowledgeStatus": "发现",
      "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
@@ -230,7 +240,7 @@
      "sourceUrl": "https://github.com/openai/openai-python/releases/tag/v3.64.0",
      "field": "OpenAI Python SDK",
      "date": "2026-12-05",
-     "summary": "GitHub 发布订阅 · 日期为记录更新时间，请查看原始变更说明",
+     "summary": "发布记录 · GitHub Releases · 请查看原始变更说明",
      "verification": "待核验",
      "knowledgeStatus": "发现",
      "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
@@ -240,7 +250,7 @@
      "sourceUrl": "https://github.com/openai/openai-python/releases/tag/v3.63.0",
      "field": "OpenAI Python SDK",
      "date": "2026-12-03",
-     "summary": "GitHub 发布订阅 · 日期为记录更新时间，请查看原始变更说明",
+     "summary": "发布记录 · GitHub Releases · 请查看原始变更说明",
      "verification": "待核验",
      "knowledgeStatus": "发现",
      "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
@@ -250,7 +260,7 @@
      "sourceUrl": "https://github.com/openai/openai-python/releases/tag/v3.62.2",
      "field": "OpenAI Python SDK",
      "date": "2026-12-02",
-     "summary": "GitHub 发布订阅 · 日期为记录更新时间，请查看原始变更说明",
+     "summary": "发布记录 · GitHub Releases · 请查看原始变更说明",
      "verification": "待核验",
      "knowledgeStatus": "发现",
      "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
@@ -260,7 +270,7 @@
      "sourceUrl": "https://github.com/openai/openai-python/releases/tag/v3.62.1",
      "field": "OpenAI Python SDK",
      "date": "2026-12-02",
-     "summary": "GitHub 发布订阅 · 日期为记录更新时间，请查看原始变更说明",
+     "summary": "发布记录 · GitHub Releases · 请查看原始变更说明",
      "verification": "待核验",
      "knowledgeStatus": "发现",
      "evidence": "首次采集 UTC 2026-12-15T10:31:55+00:00"
@@ -320,7 +330,7 @@
   {
    "name": "SiC MOSFET",
    "status": "ok",
-   "lastSuccess": "2026-12-16T00:05:04+00:00",
+   "lastSuccess": "2026-12-16T04:51:32+00:00",
    "added": 0,
    "items": [
     {
@@ -468,7 +478,7 @@
   {
    "name": "人机信任",
    "status": "ok",
-   "lastSuccess": "2026-12-16T00:05:04+00:00",
+   "lastSuccess": "2026-12-16T04:51:32+00:00",
    "added": 0,
    "items": [
     {
@@ -599,9 +609,357 @@
    "name": "中国要闻",
    "kind": "news",
    "status": "ok",
-   "lastSuccess": "2026-12-16T00:05:04+00:00",
-   "added": 2,
+   "lastSuccess": "2026-12-16T04:51:32+00:00",
+   "added": 29,
    "items": [
+    {
+     "title": "两年来全国已累计审核发放育儿补贴超6000万人次",
+     "sourceUrl": "https://www.chinanews.com.cn/cj/2026/12-16/10749574.shtml",
+     "field": "中国要闻",
+     "date": "2026-12-16",
+     "publishedAt": "2026-12-16T04:42:16+00:00",
+     "sourceName": "中国新闻网",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · 中国新闻网"
+    },
+    {
+     "title": "中国成功发射中国移动03星、泰景六号卫星",
+     "sourceUrl": "http://www.chinanews.com.cn/tp/hd2011/2026/12-16/1214130.shtml",
+     "field": "中国要闻",
+     "date": "2026-12-16",
+     "publishedAt": "2026-12-16T04:41:37+00:00",
+     "sourceName": "中国新闻网",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · 中国新闻网"
+    },
+    {
+     "title": "多拉尔宣言（摘译）",
+     "sourceUrl": "https://www.chinanews.com.cn/gn/2026/12-16/10749572.shtml",
+     "field": "中国要闻",
+     "date": "2026-12-16",
+     "publishedAt": "2026-12-16T04:41:02+00:00",
+     "sourceName": "中国新闻网",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · 中国新闻网"
+    },
+    {
+     "title": "A股午评：大反转，三大指数集体收涨，超2200只个股飘红",
+     "sourceUrl": "https://www.chinanews.com.cn/cj/2026/12-16/10749571.shtml",
+     "field": "中国要闻",
+     "date": "2026-12-16",
+     "publishedAt": "2026-12-16T04:28:09+00:00",
+     "sourceName": "中国新闻网",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · 中国新闻网"
+    },
+    {
+     "title": "我国成功发射中国移动03星、泰景六号卫星",
+     "sourceUrl": "https://www.chinanews.com.cn/gn/2026/12-16/10749570.shtml",
+     "field": "中国要闻",
+     "date": "2026-12-16",
+     "publishedAt": "2026-12-16T04:25:39+00:00",
+     "sourceName": "中国新闻网",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · 中国新闻网"
+    },
+    {
+     "title": "习近平出席美国总统特朗普举行的晚宴",
+     "sourceUrl": "https://www.chinanews.com.cn/gn/2026/12-16/10749567.shtml",
+     "field": "中国要闻",
+     "date": "2026-12-16",
+     "publishedAt": "2026-12-16T04:11:46+00:00",
+     "sourceName": "中国新闻网",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · 中国新闻网"
+    },
+    {
+     "title": "甘肃会宁5.8级地震应急指挥部：暂缓接收捐赠物资工作",
+     "sourceUrl": "https://www.chinanews.com.cn/sh/2026/12-16/10749569.shtml",
+     "field": "中国要闻",
+     "date": "2026-12-16",
+     "publishedAt": "2026-12-16T04:11:42+00:00",
+     "sourceName": "中国新闻网",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · 中国新闻网"
+    },
+    {
+     "title": "江西抚州交通事故致6死 警方通报：排除酒驾毒驾嫌疑",
+     "sourceUrl": "https://www.chinanews.com.cn/sh/2026/12-16/10749564.shtml",
+     "field": "中国要闻",
+     "date": "2026-12-16",
+     "publishedAt": "2026-12-16T04:02:27+00:00",
+     "sourceName": "中国新闻网",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · 中国新闻网"
+    },
+    {
+     "title": "从中华优秀传统文化中汲取养分涵养党性",
+     "sourceUrl": "https://www.chinanews.com.cn/ll/2026/12-16/10749551.shtml",
+     "field": "中国要闻",
+     "date": "2026-12-16",
+     "publishedAt": "2026-12-16T03:51:31+00:00",
+     "sourceName": "中国新闻网",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · 中国新闻网"
+    },
+    {
+     "title": "国保单位“花钱打点”即可私游，四方都要被问责",
+     "sourceUrl": "https://www.chinanews.com.cn/sh/2026/12-16/10749560.shtml",
+     "field": "中国要闻",
+     "date": "2026-12-16",
+     "publishedAt": "2026-12-16T03:49:37+00:00",
+     "sourceName": "中国新闻网",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · 中国新闻网"
+    },
+    {
+     "title": "江西发布首批“产业+国别”法律风险防范指南",
+     "sourceUrl": "https://www.chinanews.com.cn/cj/2026/12-16/10749561.shtml",
+     "field": "中国要闻",
+     "date": "2026-12-16",
+     "publishedAt": "2026-12-16T03:46:47+00:00",
+     "sourceName": "中国新闻网",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · 中国新闻网"
+    },
+    {
+     "title": "哈尔滨机场开通两条哈尔滨—泰国曼谷航线",
+     "sourceUrl": "https://www.chinanews.com.cn/sh/2026/12-16/10749559.shtml",
+     "field": "中国要闻",
+     "date": "2026-12-16",
+     "publishedAt": "2026-12-16T03:46:05+00:00",
+     "sourceName": "中国新闻网",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · 中国新闻网"
+    },
+    {
+     "title": "台湾科技文旅交流团访湘 探寻科技赋能民生实践",
+     "sourceUrl": "https://www.chinanews.com.cn/gn/2026/12-16/10749558.shtml",
+     "field": "中国要闻",
+     "date": "2026-12-16",
+     "publishedAt": "2026-12-16T03:43:26+00:00",
+     "sourceName": "中国新闻网",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · 中国新闻网"
+    },
+    {
+     "title": "当白酒开始“坐下来”，与生活推杯问盏——从南锣鼓巷到金融岛，五粮炙造双城记",
+     "sourceUrl": "https://www.chinanews.com.cn/cj/2026/12-16/10749562.shtml",
+     "field": "中国要闻",
+     "date": "2026-12-16",
+     "publishedAt": "2026-12-16T03:41:04+00:00",
+     "sourceName": "中国新闻网",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · 中国新闻网"
+    },
+    {
+     "title": "湖南南县推行“智慧监管” 把服务评价权交给老人",
+     "sourceUrl": "https://www.chinanews.com.cn/sh/2026/12-16/10749550.shtml",
+     "field": "中国要闻",
+     "date": "2026-12-16",
+     "publishedAt": "2026-12-16T03:39:20+00:00",
+     "sourceName": "中国新闻网",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · 中国新闻网"
+    },
+    {
+     "title": "天津成立制造业中试服务联盟 促进平台间资源互通共享",
+     "sourceUrl": "https://www.chinanews.com.cn/cj/2026/12-16/10749547.shtml",
+     "field": "中国要闻",
+     "date": "2026-12-16",
+     "publishedAt": "2026-12-16T03:38:32+00:00",
+     "sourceName": "中国新闻网",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · 中国新闻网"
+    },
+    {
+     "title": "长江江苏段实施临时交通管制措施",
+     "sourceUrl": "https://www.chinanews.com.cn/sh/2026/12-16/10749546.shtml",
+     "field": "中国要闻",
+     "date": "2026-12-16",
+     "publishedAt": "2026-12-16T03:37:50+00:00",
+     "sourceName": "中国新闻网",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · 中国新闻网"
+    },
+    {
+     "title": "员工带走一份饭菜的事，何必羞辱式处罚示众",
+     "sourceUrl": "https://www.chinanews.com.cn/sh/2026/12-16/10749548.shtml",
+     "field": "中国要闻",
+     "date": "2026-12-16",
+     "publishedAt": "2026-12-16T03:36:42+00:00",
+     "sourceName": "中国新闻网",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · 中国新闻网"
+    },
+    {
+     "title": "2026生活用纸产业高质量发展大会在河北保定召开",
+     "sourceUrl": "https://www.chinanews.com.cn/cj/2026/12-16/10749545.shtml",
+     "field": "中国要闻",
+     "date": "2026-12-16",
+     "publishedAt": "2026-12-16T03:35:58+00:00",
+     "sourceName": "中国新闻网",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · 中国新闻网"
+    },
+    {
+     "title": "中蒙医疗机构签署骨科合作备忘录 推进创伤诊疗与术后康复合作",
+     "sourceUrl": "https://www.chinanews.com.cn/jk/2026/12-16/10749543.shtml",
+     "field": "中国要闻",
+     "date": "2026-12-16",
+     "publishedAt": "2026-12-16T03:33:36+00:00",
+     "sourceName": "中国新闻网",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · 中国新闻网"
+    },
+    {
+     "title": "2026年空调行业用户满意度回落 产品与服务体验需优化",
+     "sourceUrl": "https://www.chinanews.com.cn/cj/2026/12-16/10749544.shtml",
+     "field": "中国要闻",
+     "date": "2026-12-16",
+     "publishedAt": "2026-12-16T03:33:32+00:00",
+     "sourceName": "中国新闻网",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · 中国新闻网"
+    },
+    {
+     "title": "沙漠越野翻车致同伴伤残 保险公司与驾驶人共担赔偿责任",
+     "sourceUrl": "https://www.chinanews.com.cn/fz/2026/12-16/10749489.shtml",
+     "field": "中国要闻",
+     "date": "2026-12-16",
+     "publishedAt": "2026-12-16T03:33:00+00:00",
+     "sourceName": "中国新闻网",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · 中国新闻网"
+    },
+    {
+     "title": "虎门大桥开始首次全封闭作业",
+     "sourceUrl": "https://www.chinanews.com.cn/gn/2026/12-16/10749539.shtml",
+     "field": "中国要闻",
+     "date": "2026-12-16",
+     "publishedAt": "2026-12-16T03:32:22+00:00",
+     "sourceName": "中国新闻网",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · 中国新闻网"
+    },
+    {
+     "title": "第三届国联投资人大会举行",
+     "sourceUrl": "https://www.chinanews.com.cn/cj/2026/12-16/10749527.shtml",
+     "field": "中国要闻",
+     "date": "2026-12-16",
+     "publishedAt": "2026-12-16T03:30:30+00:00",
+     "sourceName": "中国新闻网",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · 中国新闻网"
+    },
+    {
+     "title": "拼凑作战体系 发展先进武器 日本安保政策转向释放危险信号",
+     "sourceUrl": "https://www.chinanews.com.cn/gj/2026/12-16/10749557.shtml",
+     "field": "中国要闻",
+     "date": "2026-12-16",
+     "publishedAt": "2026-12-16T03:30:26+00:00",
+     "sourceName": "中国新闻网",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · 中国新闻网"
+    },
+    {
+     "title": "视频丨推动互利合作 促进全球增长——国际人士高度评价习近平主席在二十国集团领导人第二十一次峰会上的重要讲话",
+     "sourceUrl": "https://www.chinanews.com.cn/gj/2026/12-16/10749477.shtml",
+     "field": "中国要闻",
+     "date": "2026-12-16",
+     "publishedAt": "2026-12-16T03:28:58+00:00",
+     "sourceName": "中国新闻网",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · 中国新闻网"
+    },
+    {
+     "title": "第三届国联投资人大会金融科技专题会议成功举办",
+     "sourceUrl": "https://www.chinanews.com.cn/cj/2026/12-16/10749535.shtml",
+     "field": "中国要闻",
+     "date": "2026-12-16",
+     "publishedAt": "2026-12-16T03:28:22+00:00",
+     "sourceName": "中国新闻网",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · 中国新闻网"
+    },
+    {
+     "title": "跨越山海续写“熊猫情缘”——一位美国兽医与大熊猫的二十五年",
+     "sourceUrl": "https://www.chinanews.com.cn/gj/2026/12-16/10749555.shtml",
+     "field": "中国要闻",
+     "date": "2026-12-16",
+     "publishedAt": "2026-12-16T03:27:15+00:00",
+     "sourceName": "中国新闻网",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · 中国新闻网"
+    },
+    {
+     "title": "对“雪中表演”要关心更要尊重",
+     "sourceUrl": "https://www.chinanews.com.cn/sh/2026/12-16/10749504.shtml",
+     "field": "中国要闻",
+     "date": "2026-12-16",
+     "publishedAt": "2026-12-16T03:26:53+00:00",
+     "sourceName": "中国新闻网",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · 中国新闻网"
+    },
     {
      "title": "这门生意，让中国城市集体“上头”",
      "sourceUrl": "https://www.chinanews.com.cn/cj/2026/12-16/10749429.shtml",
@@ -938,9 +1296,57 @@
    "name": "国际与外交",
    "kind": "news",
    "status": "ok",
-   "lastSuccess": "2026-12-16T00:05:04+00:00",
-   "added": 0,
+   "lastSuccess": "2026-12-16T04:51:32+00:00",
+   "added": 14,
    "items": [
+    {
+     "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+     "sourceUrl": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po",
+     "field": "国际与外交",
+     "date": "2026-12-16",
+     "publishedAt": "2026-12-16T04:49:00+00:00",
+     "sourceName": "BBC News",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · BBC News"
+    },
+    {
+     "title": "G20 exposes rifts between Trump and allies on Russia",
+     "sourceUrl": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko",
+     "field": "国际与外交",
+     "date": "2026-12-16",
+     "publishedAt": "2026-12-16T01:44:27+00:00",
+     "sourceName": "BBC News",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · BBC News"
+    },
+    {
+     "title": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
+     "sourceUrl": "https://www.bbc.co.uk/news/articles/cqvg25dxv73eo",
+     "field": "国际与外交",
+     "date": "2026-12-16",
+     "publishedAt": "2026-12-16T00:25:42+00:00",
+     "sourceName": "BBC News",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · BBC News"
+    },
+    {
+     "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
+     "sourceUrl": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo",
+     "field": "国际与外交",
+     "date": "2026-12-16",
+     "publishedAt": "2026-12-16T00:23:55+00:00",
+     "sourceName": "BBC News",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · BBC News"
+    },
     {
      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
@@ -971,6 +1377,18 @@
      "field": "国际与外交",
      "date": "2026-12-15",
      "publishedAt": "2026-12-15T18:22:58+00:00",
+     "sourceName": "BBC News",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · BBC News"
+    },
+    {
+     "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+     "sourceUrl": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo",
+     "field": "国际与外交",
+     "date": "2026-12-15",
+     "publishedAt": "2026-12-15T18:02:43+00:00",
      "sourceName": "BBC News",
      "summary": "",
      "verification": "待核验",
@@ -1038,6 +1456,18 @@
      "evidence": "公开 RSS · BBC News"
     },
     {
+     "title": "Israel and EU's top diplomats promise to repair strained relations",
+     "sourceUrl": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo",
+     "field": "国际与外交",
+     "date": "2026-12-15",
+     "publishedAt": "2026-12-15T14:46:47+00:00",
+     "sourceName": "BBC News",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · BBC News"
+    },
+    {
      "title": "Three people injured after planes clip tails at JFK airport in New York",
      "sourceUrl": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o",
      "field": "国际与外交",
@@ -1048,6 +1478,102 @@
      "verification": "待核验",
      "knowledgeStatus": "发现",
      "evidence": "公开 RSS · BBC News"
+    },
+    {
+     "title": "【专题报道】“安全不能等待”：聚焦人工智能安全 三大科技巨头在联合国发声",
+     "sourceUrl": "https://news.un.org/feed/view/zh/story/2026/12/1143369",
+     "field": "国际与外交",
+     "date": "2026-12-15",
+     "publishedAt": "2026-12-15T12:00:00+00:00",
+     "sourceName": "联合国新闻",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · 联合国新闻"
+    },
+    {
+     "title": "联合国：古巴面临数十年来“最艰难的一年”",
+     "sourceUrl": "https://news.un.org/feed/view/zh/story/2026/12/1143368",
+     "field": "国际与外交",
+     "date": "2026-12-15",
+     "publishedAt": "2026-12-15T12:00:00+00:00",
+     "sourceName": "联合国新闻",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · 联合国新闻"
+    },
+    {
+     "title": "联合国呼吁加强青年参与和平进程 赋予青年实质性决策权",
+     "sourceUrl": "https://news.un.org/feed/view/zh/story/2026/12/1143367",
+     "field": "国际与外交",
+     "date": "2026-12-15",
+     "publishedAt": "2026-12-15T12:00:00+00:00",
+     "sourceName": "联合国新闻",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · 联合国新闻"
+    },
+    {
+     "title": "联大主席呼吁加强人工智能全球治理 确保发展成果惠及所有国家",
+     "sourceUrl": "https://news.un.org/feed/view/zh/story/2026/12/1143366",
+     "field": "国际与外交",
+     "date": "2026-12-15",
+     "publishedAt": "2026-12-15T12:00:00+00:00",
+     "sourceName": "联合国新闻",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · 联合国新闻"
+    },
+    {
+     "title": "联合国：利比亚政治僵局持续近五年，亟需推进选举和机构统一",
+     "sourceUrl": "https://news.un.org/feed/view/zh/story/2026/12/1143363",
+     "field": "国际与外交",
+     "date": "2026-12-15",
+     "publishedAt": "2026-12-15T12:00:00+00:00",
+     "sourceName": "联合国新闻",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · 联合国新闻"
+    },
+    {
+     "title": "38个捐助方承诺为联合国中央应急基金2027年提供2.75亿美元",
+     "sourceUrl": "https://news.un.org/feed/view/zh/story/2026/12/1143365",
+     "field": "国际与外交",
+     "date": "2026-12-15",
+     "publishedAt": "2026-12-15T12:00:00+00:00",
+     "sourceName": "联合国新闻",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · 联合国新闻"
+    },
+    {
+     "title": "独立调查委员会：俄罗斯在乌克兰被占领区强行推行俄式教育，构成危害人类罪",
+     "sourceUrl": "https://news.un.org/feed/view/zh/story/2026/12/1143364",
+     "field": "国际与外交",
+     "date": "2026-12-15",
+     "publishedAt": "2026-12-15T12:00:00+00:00",
+     "sourceName": "联合国新闻",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · 联合国新闻"
+    },
+    {
+     "title": "全球互联网论坛在内罗毕召开，联合国呼吁建立包容性的人工智能治理机制",
+     "sourceUrl": "https://news.un.org/feed/view/zh/story/2026/12/1143362",
+     "field": "国际与外交",
+     "date": "2026-12-15",
+     "publishedAt": "2026-12-15T12:00:00+00:00",
+     "sourceName": "联合国新闻",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · 联合国新闻"
     },
     {
      "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
@@ -1617,9 +2143,33 @@
    "name": "经济与商业",
    "kind": "news",
    "status": "ok",
-   "lastSuccess": "2026-12-16T00:05:04+00:00",
-   "added": 0,
+   "lastSuccess": "2026-12-16T04:51:32+00:00",
+   "added": 2,
    "items": [
+    {
+     "title": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
+     "sourceUrl": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo",
+     "field": "经济与商业",
+     "date": "2026-12-16",
+     "publishedAt": "2026-12-16T03:00:46+00:00",
+     "sourceName": "BBC Business",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · BBC Business"
+    },
+    {
+     "title": "Tesco plans grocery deliveries by drone",
+     "sourceUrl": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o",
+     "field": "经济与商业",
+     "date": "2026-12-16",
+     "publishedAt": "2026-12-16T00:16:03+00:00",
+     "sourceName": "BBC Business",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · BBC Business"
+    },
     {
      "title": "Credit union closes as members' savings returned",
      "sourceUrl": "https://www.bbc.co.uk/news/articles/c6d913j8y0vdo",
@@ -2064,7 +2614,7 @@
    "name": "科技",
    "kind": "news",
    "status": "ok",
-   "lastSuccess": "2026-12-16T00:05:04+00:00",
+   "lastSuccess": "2026-12-16T04:51:32+00:00",
    "added": 0,
    "items": [
     {
@@ -2259,7 +2809,7 @@
    "name": "科学与环境",
    "kind": "news",
    "status": "ok",
-   "lastSuccess": "2026-12-16T00:05:04+00:00",
+   "lastSuccess": "2026-12-16T04:51:32+00:00",
    "added": 0,
    "items": [
     {
@@ -2526,7 +3076,7 @@
    "name": "健康",
    "kind": "news",
    "status": "ok",
-   "lastSuccess": "2026-12-16T00:05:04+00:00",
+   "lastSuccess": "2026-12-16T04:51:32+00:00",
    "added": 0,
    "items": [
     {
@@ -2877,7 +3427,7 @@
    "name": "文化",
    "kind": "news",
    "status": "ok",
-   "lastSuccess": "2026-12-16T00:05:04+00:00",
+   "lastSuccess": "2026-12-16T04:51:32+00:00",
    "added": 0,
    "items": [
     {
@@ -3084,7 +3634,7 @@
    "name": "体育",
    "kind": "news",
    "status": "ok",
-   "lastSuccess": "2026-12-16T00:05:04+00:00",
+   "lastSuccess": "2026-12-16T04:51:32+00:00",
    "added": 0,
    "items": [
     {
