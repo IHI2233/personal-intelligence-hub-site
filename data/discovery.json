@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-25T17:22:44+00:00",
+ "generatedAt": "2026-12-26T02:37:22+00:00",
  "channels": [
   {
    "name": "OpenAI Agents SDK",
    "status": "ok",
-   "lastSuccess": "2026-12-25T17:22:44+00:00",
+   "lastSuccess": "2026-12-26T02:37:22+00:00",
    "added": 0,
    "items": [
     {
@@ -192,7 +192,7 @@
   {
    "name": "OpenAI Python SDK",
    "status": "ok",
-   "lastSuccess": "2026-12-25T17:22:44+00:00",
+   "lastSuccess": "2026-12-26T02:37:22+00:00",
    "added": 0,
    "items": [
     {
@@ -440,7 +440,7 @@
   {
    "name": "SiC MOSFET",
    "status": "ok",
-   "lastSuccess": "2026-12-25T17:22:44+00:00",
+   "lastSuccess": "2026-12-26T02:37:22+00:00",
    "added": 0,
    "items": [
     {
@@ -598,7 +598,7 @@
   {
    "name": "人机信任",
    "status": "ok",
-   "lastSuccess": "2026-12-25T17:22:44+00:00",
+   "lastSuccess": "2026-12-26T02:37:22+00:00",
    "added": 0,
    "items": [
     {
@@ -729,9 +729,225 @@
    "name": "中国要闻",
    "kind": "news",
    "status": "ok",
-   "lastSuccess": "2026-12-25T17:22:44+00:00",
-   "added": 30,
+   "lastSuccess": "2026-12-26T02:37:22+00:00",
+   "added": 18,
    "items": [
+    {
+     "title": "一条运河改写向海版图 广西从“一片海”走向“全域兴”",
+     "sourceUrl": "https://www.chinanews.com.cn/cj/2026/12-26/10755125.shtml",
+     "field": "中国要闻",
+     "date": "2026-12-26",
+     "publishedAt": "2026-12-26T02:28:03+00:00",
+     "sourceName": "中国新闻网",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · 中国新闻网"
+    },
+    {
+     "title": "厄瓜多尔北部沿海遭强降雨已致8人死亡",
+     "sourceUrl": "https://www.chinanews.com.cn/gj/2026/12-26/10755126.shtml",
+     "field": "中国要闻",
+     "date": "2026-12-26",
+     "publishedAt": "2026-12-26T02:27:00+00:00",
+     "sourceName": "中国新闻网",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · 中国新闻网"
+    },
+    {
+     "title": "云南雨崩景区每日“封顶”迎客 实名预约守住生态与安全",
+     "sourceUrl": "https://www.chinanews.com.cn/sh/2026/12-26/10755124.shtml",
+     "field": "中国要闻",
+     "date": "2026-12-26",
+     "publishedAt": "2026-12-26T02:26:06+00:00",
+     "sourceName": "中国新闻网",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · 中国新闻网"
+    },
+    {
+     "title": "海内外侨商考察团近70人走进辽宁阜新话发展、谋合作",
+     "sourceUrl": "https://www.chinanews.com.cn/hr/2026/12-26/10755122.shtml",
+     "field": "中国要闻",
+     "date": "2026-12-26",
+     "publishedAt": "2026-12-26T02:24:34+00:00",
+     "sourceName": "中国新闻网",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · 中国新闻网"
+    },
+    {
+     "title": "AI预警烧伤脓毒症风险 广州医院发布专科模型",
+     "sourceUrl": "https://www.chinanews.com.cn/jk/2026/12-26/10755123.shtml",
+     "field": "中国要闻",
+     "date": "2026-12-26",
+     "publishedAt": "2026-12-26T02:24:22+00:00",
+     "sourceName": "中国新闻网",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · 中国新闻网"
+    },
+    {
+     "title": "日本扩军备武遭多方批评：军费持续暴涨，政府漠视民生",
+     "sourceUrl": "https://www.chinanews.com.cn/gj/2026/12-26/10755121.shtml",
+     "field": "中国要闻",
+     "date": "2026-12-26",
+     "publishedAt": "2026-12-26T02:16:48+00:00",
+     "sourceName": "中国新闻网",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · 中国新闻网"
+    },
+    {
+     "title": "习言道｜领导干部要时时处处抵住“围猎”和侵蚀",
+     "sourceUrl": "https://www.chinanews.com.cn/gn/2026/12-26/10755119.shtml",
+     "field": "中国要闻",
+     "date": "2026-12-26",
+     "publishedAt": "2026-12-26T02:14:04+00:00",
+     "sourceName": "中国新闻网",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · 中国新闻网"
+    },
+    {
+     "title": "国宝合璧 子弹库战国帛书《四时令》回归祖国",
+     "sourceUrl": "https://www.chinanews.com.cn/gn/2026/12-26/10755120.shtml",
+     "field": "中国要闻",
+     "date": "2026-12-26",
+     "publishedAt": "2026-12-26T02:11:02+00:00",
+     "sourceName": "中国新闻网",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · 中国新闻网"
+    },
+    {
+     "title": "山西新绛化工厂爆炸后续处置推进 人员安置、房屋排查同步开展",
+     "sourceUrl": "https://www.chinanews.com.cn/sh/2026/12-26/10755118.shtml",
+     "field": "中国要闻",
+     "date": "2026-12-25",
+     "publishedAt": "2026-12-25T23:29:17+00:00",
+     "sourceName": "中国新闻网",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · 中国新闻网"
+    },
+    {
+     "title": "12月26日新闻早报",
+     "sourceUrl": "https://www.chinanews.com.cn/iframe/2026/12-26/10755117.shtml",
+     "field": "中国要闻",
+     "date": "2026-12-25",
+     "publishedAt": "2026-12-25T22:47:23+00:00",
+     "sourceName": "中国新闻网",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · 中国新闻网"
+    },
+    {
+     "title": "中国人民银行：推动货币政策操作框架改革完善",
+     "sourceUrl": "https://www.chinanews.com.cn/cj/2026/12-26/10755116.shtml",
+     "field": "中国要闻",
+     "date": "2026-12-25",
+     "publishedAt": "2026-12-25T22:38:16+00:00",
+     "sourceName": "中国新闻网",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · 中国新闻网"
+    },
+    {
+     "title": "各地陆续推出跨年迎新消费季活动 年终购物车有啥新变化",
+     "sourceUrl": "https://www.chinanews.com.cn/cj/2026/12-26/10755115.shtml",
+     "field": "中国要闻",
+     "date": "2026-12-25",
+     "publishedAt": "2026-12-25T22:26:29+00:00",
+     "sourceName": "中国新闻网",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · 中国新闻网"
+    },
+    {
+     "title": "“AI数学家”袭来，人类数学家何为",
+     "sourceUrl": "https://www.chinanews.com.cn/sh/2026/12-26/10755114.shtml",
+     "field": "中国要闻",
+     "date": "2026-12-25",
+     "publishedAt": "2026-12-25T22:22:41+00:00",
+     "sourceName": "中国新闻网",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · 中国新闻网"
+    },
+    {
+     "title": "一票难求！APEC盛会主会场开放预约",
+     "sourceUrl": "https://www.chinanews.com.cn/sh/2026/12-26/10755113.shtml",
+     "field": "中国要闻",
+     "date": "2026-12-25",
+     "publishedAt": "2026-12-25T22:17:55+00:00",
+     "sourceName": "中国新闻网",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · 中国新闻网"
+    },
+    {
+     "title": "金价今年跌超16% 明年或将怎么走？",
+     "sourceUrl": "https://www.chinanews.com.cn/cj/2026/12-26/10755112.shtml",
+     "field": "中国要闻",
+     "date": "2026-12-25",
+     "publishedAt": "2026-12-25T22:07:40+00:00",
+     "sourceName": "中国新闻网",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · 中国新闻网"
+    },
+    {
+     "title": "普京签署总统令征召28.6万人入伍",
+     "sourceUrl": "https://www.chinanews.com.cn/gj/2026/12-26/10755111.shtml",
+     "field": "中国要闻",
+     "date": "2026-12-25",
+     "publishedAt": "2026-12-25T22:05:00+00:00",
+     "sourceName": "中国新闻网",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · 中国新闻网"
+    },
+    {
+     "title": "中国男子冰球职业联赛（沈阳站）收官 北京京狮队高居榜首",
+     "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-26/10755110.shtml",
+     "field": "中国要闻",
+     "date": "2026-12-25",
+     "publishedAt": "2026-12-25T22:03:38+00:00",
+     "sourceName": "中国新闻网",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · 中国新闻网"
+    },
+    {
+     "title": "直播：连接燕郊、平谷 记者体验北京地铁22号线",
+     "sourceUrl": "https://www.chinanews.com.cn/iframe/2026/12-26/10755109.shtml",
+     "field": "中国要闻",
+     "date": "2026-12-25",
+     "publishedAt": "2026-12-25T21:31:28+00:00",
+     "sourceName": "中国新闻网",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · 中国新闻网"
+    },
     {
      "title": "CBA常规赛第18轮：辽宁队主场战胜天津队 哈德森球衣退役",
      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-26/10755106.shtml",
@@ -1475,222 +1691,6 @@
      "verification": "待核验",
      "knowledgeStatus": "发现",
      "evidence": "公开 RSS · 中国新闻网"
-    },
-    {
-     "title": "全球“吸引力版图”正在改写：Z世代眼中的中国，变了",
-     "sourceUrl": "https://www.chinanews.com.cn/gj/2026/12-24/10754469.shtml",
-     "field": "中国要闻",
-     "date": "2026-12-24",
-     "publishedAt": "2026-12-24T15:37:26+00:00",
-     "sourceName": "中国新闻网",
-     "summary": "",
-     "verification": "待核验",
-     "knowledgeStatus": "发现",
-     "evidence": "公开 RSS · 中国新闻网"
-    },
-    {
-     "title": "全球媒体聚焦 | 外媒关注中国人工智能加速普及 创新成果惠及更多民众",
-     "sourceUrl": "https://www.chinanews.com.cn/gj/2026/12-24/10754468.shtml",
-     "field": "中国要闻",
-     "date": "2026-12-24",
-     "publishedAt": "2026-12-24T15:34:06+00:00",
-     "sourceName": "中国新闻网",
-     "summary": "",
-     "verification": "待核验",
-     "knowledgeStatus": "发现",
-     "evidence": "公开 RSS · 中国新闻网"
-    },
-    {
-     "title": "中柬考古团队首次携手探寻史前文明",
-     "sourceUrl": "https://www.chinanews.com.cn/gj/2026/12-24/10754467.shtml",
-     "field": "中国要闻",
-     "date": "2026-12-24",
-     "publishedAt": "2026-12-24T15:30:32+00:00",
-     "sourceName": "中国新闻网",
-     "summary": "",
-     "verification": "待核验",
-     "knowledgeStatus": "发现",
-     "evidence": "公开 RSS · 中国新闻网"
-    },
-    {
-     "title": "【好评中国】2026医保账本，装着13.31亿人的踏实与暖意",
-     "sourceUrl": "https://www.chinanews.com.cn/ll/2026/12-24/10754466.shtml",
-     "field": "中国要闻",
-     "date": "2026-12-24",
-     "publishedAt": "2026-12-24T15:28:56+00:00",
-     "sourceName": "中国新闻网",
-     "summary": "",
-     "verification": "待核验",
-     "knowledgeStatus": "发现",
-     "evidence": "公开 RSS · 中国新闻网"
-    },
-    {
-     "title": "【好评中国】中安时评 | 数说2026：从2.6亿款消费品品种看供需双向成就之道",
-     "sourceUrl": "https://www.chinanews.com.cn/ll/2026/12-24/10754465.shtml",
-     "field": "中国要闻",
-     "date": "2026-12-24",
-     "publishedAt": "2026-12-24T15:26:32+00:00",
-     "sourceName": "中国新闻网",
-     "summary": "",
-     "verification": "待核验",
-     "knowledgeStatus": "发现",
-     "evidence": "公开 RSS · 中国新闻网"
-    },
-    {
-     "title": "我是家乡代言人丨一城藏山海 一眼越千年",
-     "sourceUrl": "https://www.chinanews.com.cn/sh/2026/12-24/10754464.shtml",
-     "field": "中国要闻",
-     "date": "2026-12-24",
-     "publishedAt": "2026-12-24T15:24:08+00:00",
-     "sourceName": "中国新闻网",
-     "summary": "",
-     "verification": "待核验",
-     "knowledgeStatus": "发现",
-     "evidence": "公开 RSS · 中国新闻网"
-    },
-    {
-     "title": "顺着大河流向海｜江河尽处是潮头——海南自贸港封关一年看海口",
-     "sourceUrl": "https://www.chinanews.com.cn/gn/2026/12-24/10754463.shtml",
-     "field": "中国要闻",
-     "date": "2026-12-24",
-     "publishedAt": "2026-12-24T15:20:33+00:00",
-     "sourceName": "中国新闻网",
-     "summary": "",
-     "verification": "待核验",
-     "knowledgeStatus": "发现",
-     "evidence": "公开 RSS · 中国新闻网"
-    },
-    {
-     "title": "湾区速评丨从“开门等客”到“按需生产” 一匹花布里的制造业破立之道",
-     "sourceUrl": "https://www.chinanews.com.cn/cj/2026/12-24/10754462.shtml",
-     "field": "中国要闻",
-     "date": "2026-12-24",
-     "publishedAt": "2026-12-24T15:15:49+00:00",
-     "sourceName": "中国新闻网",
-     "summary": "",
-     "verification": "待核验",
-     "knowledgeStatus": "发现",
-     "evidence": "公开 RSS · 中国新闻网"
-    },
-    {
-     "title": "我国成功发射遥感五十一号01-03星",
-     "sourceUrl": "https://www.chinanews.com.cn/gn/2026/12-24/10754461.shtml",
-     "field": "中国要闻",
-     "date": "2026-12-24",
-     "publishedAt": "2026-12-24T15:07:51+00:00",
-     "sourceName": "中国新闻网",
-     "summary": "",
-     "verification": "待核验",
-     "knowledgeStatus": "发现",
-     "evidence": "公开 RSS · 中国新闻网"
-    },
-    {
-     "title": "把内需潜力变为发展势能 这些赛道增长可期",
-     "sourceUrl": "https://www.chinanews.com.cn/cj/2026/12-24/10754460.shtml",
-     "field": "中国要闻",
-     "date": "2026-12-24",
-     "publishedAt": "2026-12-24T15:04:34+00:00",
-     "sourceName": "中国新闻网",
-     "summary": "",
-     "verification": "待核验",
-     "knowledgeStatus": "发现",
-     "evidence": "公开 RSS · 中国新闻网"
-    },
-    {
-     "title": "人这一辈子，一定要在冬天看一场“吉林雾凇”！",
-     "sourceUrl": "https://www.chinanews.com.cn/sh/2026/12-24/10754459.shtml",
-     "field": "中国要闻",
-     "date": "2026-12-24",
-     "publishedAt": "2026-12-24T14:53:28+00:00",
-     "sourceName": "中国新闻网",
-     "summary": "",
-     "verification": "待核验",
-     "knowledgeStatus": "发现",
-     "evidence": "公开 RSS · 中国新闻网"
-    },
-    {
-     "title": "云南农商银行在昆明揭牌开业 资产规模超1.4万亿元",
-     "sourceUrl": "https://www.chinanews.com.cn/cj/2026/12-24/10754454.shtml",
-     "field": "中国要闻",
-     "date": "2026-12-24",
-     "publishedAt": "2026-12-24T14:44:17+00:00",
-     "sourceName": "中国新闻网",
-     "summary": "",
-     "verification": "待核验",
-     "knowledgeStatus": "发现",
-     "evidence": "公开 RSS · 中国新闻网"
-    },
-    {
-     "title": "冰雪微笑曲线｜一片冰雪串起一条链，吉林让“冷资源”奔涌“热动能”",
-     "sourceUrl": "https://www.chinanews.com.cn/cj/2026/12-24/10754452.shtml",
-     "field": "中国要闻",
-     "date": "2026-12-24",
-     "publishedAt": "2026-12-24T14:34:48+00:00",
-     "sourceName": "中国新闻网",
-     "summary": "",
-     "verification": "待核验",
-     "knowledgeStatus": "发现",
-     "evidence": "公开 RSS · 中国新闻网"
-    },
-    {
-     "title": "中国央行行长和证监会主席会谈 讨论完善资本市场稳市机制等议题",
-     "sourceUrl": "https://www.chinanews.com.cn/cj/2026/12-24/10754414.shtml",
-     "field": "中国要闻",
-     "date": "2026-12-24",
-     "publishedAt": "2026-12-24T14:24:14+00:00",
-     "sourceName": "中国新闻网",
-     "summary": "",
-     "verification": "待核验",
-     "knowledgeStatus": "发现",
-     "evidence": "公开 RSS · 中国新闻网"
-    },
-    {
-     "title": "广西首次大规模陆域石英砂勘查收官 保障千亿元硅基新材料产业发展",
-     "sourceUrl": "https://www.chinanews.com.cn/cj/2026/12-24/10754388.shtml",
-     "field": "中国要闻",
-     "date": "2026-12-24",
-     "publishedAt": "2026-12-24T14:24:14+00:00",
-     "sourceName": "中国新闻网",
-     "summary": "",
-     "verification": "待核验",
-     "knowledgeStatus": "发现",
-     "evidence": "公开 RSS · 中国新闻网"
-    },
-    {
-     "title": "广东争取到2028年底能效基准水平以下产能基本清零",
-     "sourceUrl": "https://www.chinanews.com.cn/cj/2026/12-24/10754390.shtml",
-     "field": "中国要闻",
-     "date": "2026-12-24",
-     "publishedAt": "2026-12-24T14:22:14+00:00",
-     "sourceName": "中国新闻网",
-     "summary": "",
-     "verification": "待核验",
-     "knowledgeStatus": "发现",
-     "evidence": "公开 RSS · 中国新闻网"
-    },
-    {
-     "title": "四川应急管理“十五五”期间将着眼“防”字做文章",
-     "sourceUrl": "https://www.chinanews.com.cn/sh/2026/12-24/10754396.shtml",
-     "field": "中国要闻",
-     "date": "2026-12-24",
-     "publishedAt": "2026-12-24T14:21:58+00:00",
-     "sourceName": "中国新闻网",
-     "summary": "",
-     "verification": "待核验",
-     "knowledgeStatus": "发现",
-     "evidence": "公开 RSS · 中国新闻网"
-    },
-    {
-     "title": "40亿元投资落户 重庆巴南招商工作实现“季季有签约”",
-     "sourceUrl": "https://www.chinanews.com.cn/cj/2026/12-24/10754415.shtml",
-     "field": "中国要闻",
-     "date": "2026-12-24",
-     "publishedAt": "2026-12-24T14:21:56+00:00",
-     "sourceName": "中国新闻网",
-     "summary": "",
-     "verification": "待核验",
-     "knowledgeStatus": "发现",
-     "evidence": "公开 RSS · 中国新闻网"
     }
    ],
    "sources": [
@@ -1704,15 +1704,15 @@
    "name": "国际与外交",
    "kind": "news",
    "status": "ok",
-   "lastSuccess": "2026-12-25T17:22:44+00:00",
-   "added": 16,
+   "lastSuccess": "2026-12-26T02:37:22+00:00",
+   "added": 2,
    "items": [
     {
-     "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-     "sourceUrl": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko",
+     "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+     "sourceUrl": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
      "field": "国际与外交",
-     "date": "2026-12-25",
-     "publishedAt": "2026-12-25T17:00:53+00:00",
+     "date": "2026-12-26",
+     "publishedAt": "2026-12-26T02:03:46+00:00",
      "sourceName": "BBC News",
      "summary": "",
      "verification": "待核验",
@@ -1720,11 +1720,23 @@
      "evidence": "公开 RSS · BBC News"
     },
     {
-     "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+     "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
      "sourceUrl": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno",
      "field": "国际与外交",
      "date": "2026-12-25",
-     "publishedAt": "2026-12-25T16:19:14+00:00",
+     "publishedAt": "2026-12-25T21:15:05+00:00",
+     "sourceName": "BBC News",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · BBC News"
+    },
+    {
+     "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+     "sourceUrl": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko",
+     "field": "国际与外交",
+     "date": "2026-12-25",
+     "publishedAt": "2026-12-25T19:26:38+00:00",
      "sourceName": "BBC News",
      "summary": "",
      "verification": "待核验",
@@ -1833,6 +1845,18 @@
      "field": "国际与外交",
      "date": "2026-12-25",
      "publishedAt": "2026-12-25T00:09:13+00:00",
+     "sourceName": "BBC News",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · BBC News"
+    },
+    {
+     "title": "Why the world's seemingly unshakeable powers may be more fragile than they look",
+     "sourceUrl": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o",
+     "field": "国际与外交",
+     "date": "2026-12-25",
+     "publishedAt": "2026-12-25T00:02:53+00:00",
      "sourceName": "BBC News",
      "summary": "",
      "verification": "待核验",
@@ -2642,30 +2666,6 @@
      "verification": "待核验",
      "knowledgeStatus": "发现",
      "evidence": "公开 RSS · BBC News"
-    },
-    {
-     "title": "Iran blames US for deadly drone strike in Iraq",
-     "sourceUrl": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o",
-     "field": "国际与外交",
-     "date": "2026-12-22",
-     "publishedAt": "2026-12-22T12:47:13+00:00",
-     "sourceName": "BBC News",
-     "summary": "",
-     "verification": "待核验",
-     "knowledgeStatus": "发现",
-     "evidence": "公开 RSS · BBC News"
-    },
-    {
-     "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
-     "sourceUrl": "https://www.bbc.co.uk/news/articles/cqkgr84npymno",
-     "field": "国际与外交",
-     "date": "2026-12-22",
-     "publishedAt": "2026-12-22T12:25:25+00:00",
-     "sourceName": "BBC News",
-     "summary": "",
-     "verification": "待核验",
-     "knowledgeStatus": "发现",
-     "evidence": "公开 RSS · BBC News"
     }
    ],
    "sources": [
@@ -2683,9 +2683,21 @@
    "name": "经济与商业",
    "kind": "news",
    "status": "ok",
-   "lastSuccess": "2026-12-25T17:22:44+00:00",
+   "lastSuccess": "2026-12-26T02:37:22+00:00",
    "added": 1,
    "items": [
+    {
+     "title": "China warns of global economic chaos over US chip law",
+     "sourceUrl": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
+     "field": "经济与商业",
+     "date": "2026-12-25",
+     "publishedAt": "2026-12-25T14:01:20+00:00",
+     "sourceName": "BBC Business",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · BBC Business"
+    },
     {
      "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
      "sourceUrl": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo",
@@ -3633,18 +3645,6 @@
      "verification": "待核验",
      "knowledgeStatus": "发现",
      "evidence": "公开 RSS · BBC Business"
-    },
-    {
-     "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-     "sourceUrl": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo",
-     "field": "经济与商业",
-     "date": "2026-12-17",
-     "publishedAt": "2026-12-17T02:23:09+00:00",
-     "sourceName": "BBC Business",
-     "summary": "",
-     "verification": "待核验",
-     "knowledgeStatus": "发现",
-     "evidence": "公开 RSS · BBC Business"
     }
    ],
    "sources": [
@@ -3658,9 +3658,21 @@
    "name": "科技",
    "kind": "news",
    "status": "ok",
-   "lastSuccess": "2026-12-25T17:22:44+00:00",
+   "lastSuccess": "2026-12-26T02:37:22+00:00",
    "added": 1,
    "items": [
+    {
+     "title": "German voice actors who fear being dubbed out of existence by AI",
+     "sourceUrl": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo",
+     "field": "科技",
+     "date": "2026-12-26",
+     "publishedAt": "2026-12-26T00:15:05+00:00",
+     "sourceName": "BBC Technology",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · BBC Technology"
+    },
     {
      "title": "China warns of global economic chaos over US chip law",
      "sourceUrl": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
@@ -4068,78 +4080,6 @@
      "verification": "待核验",
      "knowledgeStatus": "发现",
      "evidence": "公开 RSS · BBC Technology"
-    },
-    {
-     "title": "Watch: Trying out South Korea's free official AI chatbot",
-     "sourceUrl": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo",
-     "field": "科技",
-     "date": "2026-12-15",
-     "publishedAt": "2026-12-15T23:08:57+00:00",
-     "sourceName": "BBC Technology",
-     "summary": "",
-     "verification": "待核验",
-     "knowledgeStatus": "发现",
-     "evidence": "公开 RSS · BBC Technology"
-    },
-    {
-     "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
-     "sourceUrl": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo",
-     "field": "科技",
-     "date": "2026-12-15",
-     "publishedAt": "2026-12-15T18:02:43+00:00",
-     "sourceName": "BBC Technology",
-     "summary": "",
-     "verification": "待核验",
-     "knowledgeStatus": "发现",
-     "evidence": "公开 RSS · BBC Technology"
-    },
-    {
-     "title": "Tesla's self-driving system approved for whole of EU",
-     "sourceUrl": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo",
-     "field": "科技",
-     "date": "2026-12-15",
-     "publishedAt": "2026-12-15T14:06:38+00:00",
-     "sourceName": "BBC Technology",
-     "summary": "",
-     "verification": "待核验",
-     "knowledgeStatus": "发现",
-     "evidence": "公开 RSS · BBC Technology"
-    },
-    {
-     "title": "Dangerous AI incident could be weeks away, warns PM",
-     "sourceUrl": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o",
-     "field": "科技",
-     "date": "2026-12-15",
-     "publishedAt": "2026-12-15T13:21:46+00:00",
-     "sourceName": "BBC Technology",
-     "summary": "",
-     "verification": "待核验",
-     "knowledgeStatus": "发现",
-     "evidence": "公开 RSS · BBC Technology"
-    },
-    {
-     "title": "Karan Johar on ending 'Koffee', single parenting and AI",
-     "sourceUrl": "https://www.bbc.co.uk/news/videos/ckx27ze80x2zo",
-     "field": "科技",
-     "date": "2026-12-15",
-     "publishedAt": "2026-12-15T10:00:20+00:00",
-     "sourceName": "BBC Technology",
-     "summary": "",
-     "verification": "待核验",
-     "knowledgeStatus": "发现",
-     "evidence": "公开 RSS · BBC Technology"
-    },
-    {
-     "title": "Will the Nvidia scandal help rival chip makers?",
-     "sourceUrl": "https://www.bbc.co.uk/news/articles/cr8682j969d2o",
-     "field": "科技",
-     "date": "2026-12-15",
-     "publishedAt": "2026-12-15T00:03:13+00:00",
-     "sourceName": "BBC Technology",
-     "summary": "",
-     "verification": "待核验",
-     "knowledgeStatus": "发现",
-     "evidence": "公开 RSS · BBC Technology"
     }
    ],
    "sources": [
@@ -4153,15 +4093,15 @@
    "name": "科学与环境",
    "kind": "news",
    "status": "ok",
-   "lastSuccess": "2026-12-25T17:22:44+00:00",
-   "added": 3,
+   "lastSuccess": "2026-12-26T02:37:22+00:00",
+   "added": 0,
    "items": [
     {
-     "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+     "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
      "sourceUrl": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno",
      "field": "科学与环境",
      "date": "2026-12-25",
-     "publishedAt": "2026-12-25T16:19:14+00:00",
+     "publishedAt": "2026-12-25T21:15:05+00:00",
      "sourceName": "BBC Science & Environment",
      "summary": "",
      "verification": "待核验",
@@ -4923,66 +4863,6 @@
      "verification": "待核验",
      "knowledgeStatus": "发现",
      "evidence": "公开 RSS · BBC Science & Environment"
-    },
-    {
-     "title": "Europe votes to develop independent astronaut programme",
-     "sourceUrl": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go",
-     "field": "科学与环境",
-     "date": "2026-12-15",
-     "publishedAt": "2026-12-15T16:49:01+00:00",
-     "sourceName": "BBC Science & Environment",
-     "summary": "",
-     "verification": "待核验",
-     "knowledgeStatus": "发现",
-     "evidence": "公开 RSS · BBC Science & Environment"
-    },
-    {
-     "title": "Net zero plan shows 'scale of the challenge' for Wales, says first minister",
-     "sourceUrl": "https://www.bbc.co.uk/news/articles/cx62pm6d8ppgo",
-     "field": "科学与环境",
-     "date": "2026-12-15",
-     "publishedAt": "2026-12-15T14:10:23+00:00",
-     "sourceName": "BBC Science & Environment",
-     "summary": "",
-     "verification": "待核验",
-     "knowledgeStatus": "发现",
-     "evidence": "公开 RSS · BBC Science & Environment"
-    },
-    {
-     "title": "Water firms to cut bills by £209m over poor performance, Ofwat says",
-     "sourceUrl": "https://www.bbc.co.uk/news/articles/c5y4j3v7eydeo",
-     "field": "科学与环境",
-     "date": "2026-12-15",
-     "publishedAt": "2026-12-15T13:46:54+00:00",
-     "sourceName": "BBC Science & Environment",
-     "summary": "",
-     "verification": "待核验",
-     "knowledgeStatus": "发现",
-     "evidence": "公开 RSS · BBC Science & Environment"
-    },
-    {
-     "title": "First area opens in nature reserve expansion project",
-     "sourceUrl": "https://www.bbc.co.uk/news/articles/c8vg2yey0dvko",
-     "field": "科学与环境",
-     "date": "2026-12-15",
-     "publishedAt": "2026-12-15T06:11:26+00:00",
-     "sourceName": "BBC Science & Environment",
-     "summary": "",
-     "verification": "待核验",
-     "knowledgeStatus": "发现",
-     "evidence": "公开 RSS · BBC Science & Environment"
-    },
-    {
-     "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
-     "sourceUrl": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo",
-     "field": "科学与环境",
-     "date": "2026-12-15",
-     "publishedAt": "2026-12-15T04:14:31+00:00",
-     "sourceName": "BBC Science & Environment",
-     "summary": "",
-     "verification": "待核验",
-     "knowledgeStatus": "发现",
-     "evidence": "公开 RSS · BBC Science & Environment"
     }
    ],
    "sources": [
@@ -4996,8 +4876,8 @@
    "name": "健康",
    "kind": "news",
    "status": "ok",
-   "lastSuccess": "2026-12-25T17:22:44+00:00",
-   "added": 2,
+   "lastSuccess": "2026-12-26T02:37:22+00:00",
+   "added": 0,
    "items": [
     {
      "title": "Ex-HGV driver makes support hub for couriers 'who keep Christmas moving'",
@@ -5706,30 +5586,6 @@
      "verification": "待核验",
      "knowledgeStatus": "发现",
      "evidence": "公开 RSS · BBC Health"
-    },
-    {
-     "title": "Nurses and midwives warned against snooping on patient records",
-     "sourceUrl": "https://www.bbc.co.uk/news/articles/cmewve2p7xydo",
-     "field": "健康",
-     "date": "2026-12-15",
-     "publishedAt": "2026-12-15T11:00:43+00:00",
-     "sourceName": "BBC Health",
-     "summary": "",
-     "verification": "待核验",
-     "knowledgeStatus": "发现",
-     "evidence": "公开 RSS · BBC Health"
-    },
-    {
-     "title": "'Pretty brutal' social care system needs radical reform, says Baroness Casey",
-     "sourceUrl": "https://www.bbc.co.uk/news/articles/cqe87xknz10wo",
-     "field": "健康",
-     "date": "2026-12-15",
-     "publishedAt": "2026-12-15T10:02:22+00:00",
-     "sourceName": "BBC Health",
-     "summary": "",
-     "verification": "待核验",
-     "knowledgeStatus": "发现",
-     "evidence": "公开 RSS · BBC Health"
     }
    ],
    "sources": [
@@ -5743,15 +5599,27 @@
    "name": "文化",
    "kind": "news",
    "status": "ok",
-   "lastSuccess": "2026-12-25T17:22:44+00:00",
+   "lastSuccess": "2026-12-26T02:37:22+00:00",
    "added": 2,
    "items": [
     {
-     "title": "Wham's Last Christmas makes history as the 75th Christmas number one",
-     "sourceUrl": "https://www.bbc.co.uk/news/articles/cqy778zkn448o",
+     "title": "Bruce Willis' wife calls for US dementia registry",
+     "sourceUrl": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo",
      "field": "文化",
      "date": "2026-12-25",
-     "publishedAt": "2026-12-25T15:19:36+00:00",
+     "publishedAt": "2026-12-25T21:01:04+00:00",
+     "sourceName": "BBC Culture",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · BBC Culture"
+    },
+    {
+     "title": "Strictly Come Dancing crowns its Christmas champions",
+     "sourceUrl": "https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o",
+     "field": "文化",
+     "date": "2026-12-25",
+     "publishedAt": "2026-12-25T18:38:38+00:00",
      "sourceName": "BBC Culture",
      "summary": "",
      "verification": "待核验",
@@ -5763,7 +5631,19 @@
      "sourceUrl": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo",
      "field": "文化",
      "date": "2026-12-25",
-     "publishedAt": "2026-12-25T13:00:11+00:00",
+     "publishedAt": "2026-12-25T17:42:42+00:00",
+     "sourceName": "BBC Culture",
+     "summary": "",
+     "verification": "待核验",
+     "knowledgeStatus": "发现",
+     "evidence": "公开 RSS · BBC Culture"
+    },
+    {
+     "title": "Wham's Last Christmas makes history as the 75th Christmas number one",
+     "sourceUrl": "https://www.bbc.co.uk/news/articles/cqy778zkn448o",
+     "field": "文化",
+     "date": "2026-12-25",
+     "publishedAt": "2026-12-25T15:19:36+00:00",
      "sourceName": "BBC Culture",
      "summary": "",
      "verification": "待核验",
@@ -6681,30 +6561,6 @@
      "verification": "待核验",
      "knowledgeStatus": "发现",
      "evidence": "公开 RSS · BBC Culture"
-    },
-    {
-     "title": "Banksy reveals he's behind smiley yellow balloon artwork in Wales",
-     "sourceUrl": "https://www.bbc.co.uk/news/articles/cw8dvznpd19yo",
-     "field": "文化",
-     "date": "2026-12-16",
-     "publishedAt": "2026-12-16T15:33:19+00:00",
-     "sourceName": "BBC Culture",
-     "summary": "",
-     "verification": "待核验",
-     "knowledgeStatus": "发现",
-     "evidence": "公开 RSS · BBC Culture"
-    },
-    {
-     "title": "Katie Razzall: The new £150 fee for the BBC will be a tough sell",
-     "sourceUrl": "https://www.bbc.co.uk/news/articles/cjx2r3127yr2o",
-     "field": "文化",
-     "date": "2026-12-16",
-     "publishedAt": "2026-12-16T15:19:45+00:00",
-     "sourceName": "BBC Culture",
-     "summary": "",
-     "verification": "待核验",
-     "knowledgeStatus": "发现",
-     "evidence": "公开 RSS · BBC Culture"
     }
    ],
    "sources": [
@@ -6718,8 +6574,8 @@
    "name": "体育",
    "kind": "news",
    "status": "ok",
-   "lastSuccess": "2026-12-25T17:22:44+00:00",
-   "added": 6,
+   "lastSuccess": "2026-12-26T02:37:22+00:00",
+   "added": 0,
    "items": [
     {
      "title": "When England's players held a Christmas panto",
